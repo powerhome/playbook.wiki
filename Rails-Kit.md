@@ -63,6 +63,6 @@ Let's add the ability for the user to pass in the prop "title".
 PROPS = [:configured_classname,
           :configured_data,
           :configured_id,
-          :configured_title,
+          :configured_title, # Add configured_title to the PROPS
           :block].freeze
 ```

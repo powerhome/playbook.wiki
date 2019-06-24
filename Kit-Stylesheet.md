@@ -8,6 +8,14 @@ To prevent unintended style bleed, we should try to follow these guidelines:
 ```scss
 .pb_my_kit {
     /* My kit styles here */
+
+    .avatar {
+        width: 100px;
+    }
+
+    p {
+        color: red;
+    }
 }
 ```
 

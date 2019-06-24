@@ -27,7 +27,7 @@ This is generate in the browser:
 ```
 
 ## Default prop: classname
-The user should be able to add their own classes to your kit, but not override the classes required by the kit.
+The user should be able to add their own classes to the kit, but not override the classes required by the kit.
 
 ```erb
 <%= pb_rails("my_kit", props: { classname: "new_class" }) %>
@@ -39,3 +39,13 @@ This is generate in the browser:
 ```
 
 ## Default prop: data
+The user should be able to pass in their own custom data attributes to the kit, but not override any that are required by the kit.
+
+```erb
+<%= pb_rails("my_kit", props: { data: {foo: "bar"} }) %>
+```
+
+This is generate in the browser:
+```html
+<div class="pb_my_kit" data-foo="bar"></div>
+```

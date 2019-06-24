@@ -90,6 +90,7 @@ end
 Now we need to define the method for title
 
 ```rb
+# my_kit.rb
 def title
   if configured_title == default_configuration
     "If empty, show this string"
@@ -97,4 +98,15 @@ def title
     configured_title
   end
 end
+```
+
+## Step 4:
+Now use your new prop within your kit html
+
+```erb
+# my_kit.html.erb
+<%= content_tag(:div,
+    id: object.id,
+    data: object.data,
+    class: object.classname("body#{object.color}#{object.dark}")) %>
 ```

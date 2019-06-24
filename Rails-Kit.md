@@ -71,9 +71,8 @@ All of the props in the PROPS, should have `configured_` prepended.
 
 ## Step 2:
 Now we need to add it to the class initializer
-```
+```rb
 # my_kit.rb
-
 def initialize(classname: default_configuration,
               data: default_configuration,
               id: default_configuration,

@@ -1,7 +1,7 @@
 A block kit can accept any html content, as well as regular props.
 
 ## Example Block Kit
-A good example of a block kit, is the "Card" kit. 
+A good example of a block kit, is the [Card](https://github.com/powerhome/playbook/tree/master/app/pb_kits/playbook/pb_card) kit. 
 
 We want the user to be able to define any content they would like within the card, like so:
 

@@ -76,12 +76,12 @@ Now we need to add it to the class initializer
 def initialize(classname: default_configuration,
               data: default_configuration,
               id: default_configuration,
-              title: default_configuration # Add title with value of default_configuration
+              title: default_configuration # <------ Add
               &block)
     self.configured_classname = classname
     self.configured_data = data
     self.configured_id = id
-    self.configured_title = title # Add
+    self.configured_title = title # <------ Add
     self.block = block_given? ? block : nil
 end
 ```

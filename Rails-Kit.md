@@ -161,12 +161,12 @@ PROPS = [
 
 *Update the initializer*
 ```rb 
-      def initialize(
-                   # ... other props ...
-                   &block)
-        # ... other props ...
-        self.block = block_given? ? block : nil
-      end
+def initialize(
+            # ... other props ...
+            &block)
+    # ... other props ...
+    self.block = block_given? ? block : nil
+end
 ```
 
 *Add the yield method*

@@ -105,8 +105,8 @@ Now use your new prop within your kit html
 
 ```erb
 # my_kit.html.erb
-<%= content_tag(:div,
+<%= content_tag(:div, object.title
     id: object.id,
     data: object.data,
-    class: object.classname("body#{object.color}#{object.dark}")) %>
+    class: object.classname("my_kit")) %>
 ```

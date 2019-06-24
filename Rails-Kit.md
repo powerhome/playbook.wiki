@@ -85,3 +85,16 @@ def initialize(classname: default_configuration,
     self.block = block_given? ? block : nil
 end
 ```
+
+## Step 3:
+Now we need to define the method for title
+
+```rb
+def title
+  if configured_title == default_configuration
+    "If empty, show this string"
+  else
+    configured_title
+  end
+end
+```

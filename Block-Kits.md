@@ -52,3 +52,15 @@ def yield(context:)
     context.capture(&block)
 end
 ```
+
+### Step 2:
+Display the block content within your kit, with `<%= object.yield(context: self) %>`.
+
+```erb
+<%= content_tag(:div,
+    id: object.id,
+    data: object.data,
+    class: object.classname("pb_card")) do %>
+    <div><%= object.yield(context: self) %></div>
+<% end %>
+```

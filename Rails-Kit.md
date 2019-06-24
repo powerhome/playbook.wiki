@@ -154,6 +154,7 @@ Enable the block content to be passed to your kit within the `my_kit.rb` file.
 *Add `:block` to PROPS
 
 ```rb
+# my_kit.rb
 PROPS = [
           # ... other props ...
           :block].freeze
@@ -161,6 +162,7 @@ PROPS = [
 
 *Update the initializer*
 ```rb 
+# my_kit.rb
 def initialize(# ... other props ...
               &block)
     # ... other props ...
@@ -170,6 +172,7 @@ end
 
 *Add the yield method*
 ```rb
+# my_kit.rb
 def yield(context:)
     context.capture(&block)
 end
@@ -179,6 +182,7 @@ end
 Display the block content within your kit, with `<%= object.yield(context: self) %>`.
 
 ```erb
+# my_kit.html.erb
 <%= content_tag(:div,
     id: object.id,
     data: object.data,

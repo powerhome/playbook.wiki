@@ -22,7 +22,7 @@ The user should be able to add their own unique id attribute to your kit.
 <%= pb_rails("my_kit", props: { id: "awesome_id" }) %>
 ```
 
-This is generate in the browser:
+This is generated in the browser:
 ```html
 <div class="pb_my_kit" id="awesome_id"></div>
 ```
@@ -34,7 +34,7 @@ The user should be able to add their own classes to the kit, but not override th
 <%= pb_rails("my_kit", props: { classname: "new_class" }) %>
 ```
 
-This is generate in the browser:
+This is generated in the browser:
 ```html
 <div class="pb_my_kit new_class"></div>
 ```
@@ -46,7 +46,7 @@ The user should be able to pass in their own custom data attributes to the kit, 
 <%= pb_rails("my_kit", props: { data: {foo: "bar"} }) %>
 ```
 
-This is generate in the browser:
+This is generated in the browser:
 ```html
 <div class="pb_my_kit" data-foo="bar"></div>
 ```

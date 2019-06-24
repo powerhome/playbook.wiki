@@ -2,7 +2,9 @@
 A block kit can wrap around any html content, and that content be displayed within the kit html.
 
 ## Example Block Kit
-A good example of a block kit, is the "Card" kit. We want the user to be able to define any content they would like within the card, like so:
+A good example of a block kit, is the "Card" kit. 
+
+We want the user to be able to define any content they would like within the card, like so:
 
 ```erb
 <%= pb_rails("card") do %>

@@ -20,3 +20,10 @@ The user should be able to add their own unique id attribute to your kit.
 ```
 <%= pb_rails("my_kit", props: { id: "awesome_id" }) %>
 ```
+
+This is generate in the browser:
+```html
+<div class="pb_my_kit" id="awesome_id"></div>
+```
+
+## Defautl prop: classname

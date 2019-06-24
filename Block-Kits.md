@@ -22,3 +22,33 @@ And in the card kit html, we can call that content with `<%= object.yield(contex
     <div><%= object.yield(context: self) %></div>
 <% end %>
 ```
+
+## Enabling kit to accept block content
+
+### Step 1:
+Enable the block content to be passed to your kit within the `my_kit.rb` file.
+
+*Add `:block` to PROPS
+
+```rb
+PROPS = [
+          # ... other props ...
+          :block].freeze
+```
+
+*Update the initializer*
+```rb 
+      def initialize(
+                   # ... other props ...
+                   &block)
+        # ... other props ...
+        self.block = block_given? ? block : nil
+      end
+```
+
+*Add the yield method*
+```rb
+def yield(context:)
+    context.capture(&block)
+end
+```

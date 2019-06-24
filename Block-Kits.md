@@ -1,5 +1,4 @@
-# Block Kits
-A block kit can wrap around any html content, and that content be displayed within the kit html.
+A block kit can accept any html content, as well as regular props.
 
 ## Example Block Kit
 A good example of a block kit, is the "Card" kit. 

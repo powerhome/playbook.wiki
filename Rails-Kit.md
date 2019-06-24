@@ -108,7 +108,7 @@ Now use your new prop within your kit html
 <%= content_tag(:div, object.title
     id: object.id,
     data: object.data,
-    class: object.classname("my_kit")) %>
+    class: object.classname("pb_my_kit")) %>
 ```
 
 # Block Kits
@@ -174,7 +174,7 @@ Display the block content within your kit, with `<%= object.yield(context: self)
 <%= content_tag(:div,
     id: object.id,
     data: object.data,
-    class: object.classname("pb_card")) do %>
+    class: object.classname("pb_my_kit")) do %>
     <div><%= object.yield(context: self) %></div>
 <% end %>
 ```

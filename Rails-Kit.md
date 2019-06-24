@@ -2,13 +2,13 @@
 For a rails kit, the wrapping element of the kit should look like the following:
 
 ```erb
-# REGULAR KITS
+# For regular kits:
 <%= content_tag(:div, object.text
     id: object.id,
     data: object.data,
     class: object.classname("pb_my_kit")) %>
 
-# BLOCK KITS
+# For block kits:
 <%= content_tag(:div,
     id: object.id,
     data: object.data,

@@ -7,14 +7,16 @@ To prevent unintended style bleed, we should try to follow these guidelines:
 **DO**
 ```scss
 .pb_my_kit {
-    /* My kit styles here */
+    border: 1px solid green;
 
     .avatar {
         width: 100px;
     }
 
     p {
-        color: red;
+        &.status {
+            color: red;
+        }
     }
 }
 ```
@@ -22,7 +24,7 @@ To prevent unintended style bleed, we should try to follow these guidelines:
 **DON'T**
 ```scss
 .pb_my_kit {
-    /* My kit styles here */
+    border: 1px solid green;
 }
 
 .avatar {

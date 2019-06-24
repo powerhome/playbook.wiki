@@ -1,14 +1,16 @@
 # Default Props
 For a rails kit, the wrapping element of the kit should look like the following:
 
+**For regular kits:**
 ```erb
-# For regular kits:
 <%= content_tag(:div, object.text
     id: object.id,
     data: object.data,
     class: object.classname("pb_my_kit")) %>
+```
 
-# For block kits:
+**For [block kits](https://github.com/powerhome/playbook/wiki/Rails-Kit#block-kits):**
+```erb
 <%= content_tag(:div,
     id: object.id,
     data: object.data,

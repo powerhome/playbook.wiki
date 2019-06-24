@@ -66,3 +66,23 @@ PROPS = [:configured_classname,
           :configured_title, # Add configured_title to the PROPS
           :block].freeze
 ```
+
+All of the props in the PROPS, should have `configured_` prepended.
+
+## Step 2:
+Now we need to add it to the class initializer
+```
+# my_kit.rb
+
+def initialize(classname: default_configuration,
+              data: default_configuration,
+              id: default_configuration,
+              title: default_configuration # Add title with value of default_configuration
+              &block)
+    self.configured_classname = classname
+    self.configured_data = data
+    self.configured_id = id
+    self.configured_title = title # Add
+    self.block = block_given? ? block : nil
+end
+```

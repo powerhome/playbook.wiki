@@ -50,3 +50,19 @@ This is generate in the browser:
 ```html
 <div class="pb_my_kit" data-foo="bar"></div>
 ```
+
+
+# Adding a prop
+To extend a kit to add another prop, view the following steps:
+
+## Step 1:
+Let's add the ability for the user to pass in the prop "title".
+
+```rb
+# my_kit.rb
+PROPS = [:configured_classname,
+          :configured_data,
+          :configured_id,
+          :configured_title,
+          :block].freeze
+```

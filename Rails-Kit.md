@@ -1,3 +1,4 @@
+# Default Props
 For a rails kit, the wrapping element of the kit should look like the following:
 
 ```erb

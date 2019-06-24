@@ -1,5 +1,8 @@
 Kit stylesheets are included globally. 
-To prevent unintented style bleed, we should always keep our kit styles contained within an overall kit class.
+
+To prevent unintended style bleed, we should try to follow these guidelines:
+* Keep out kit styles contained with an overall kit class.
+* Make sure the kit class has a unique name
 
 ```scss
 .pb_my_kit {

@@ -36,6 +36,14 @@ end
 
 # Setting Default Values
 There are many cases where we will want to set a default value if a prop value has not been set. 
+* [Default value](https://github.com/powerhome/playbook/wiki/Rails-Kit-Helpers#default-value)
+* [Adjusted value](https://github.com/powerhome/playbook/wiki/Rails-Kit-Helpers#adjusted-value)
+* [Concat value](https://github.com/powerhome/playbook/wiki/Rails-Kit-Helpers#concat-value)
+* [Merge value](https://github.com/powerhome/playbook/wiki/Rails-Kit-Helpers#merge-value)
+* [One of value](https://github.com/powerhome/playbook/wiki/Rails-Kit-Helpers#one-of-value)
+* [True value](https://github.com/powerhome/playbook/wiki/Rails-Kit-Helpers#true-value)
+* [False value](https://github.com/powerhome/playbook/wiki/Rails-Kit-Helpers#false-value)
+
 
 ## Default value
 If a prop value has not been set, provide a default value

@@ -1,11 +1,11 @@
 In playbook, there is a kit generator.
 
-## Usage
+# Usage
 ```bash
 rails generate kit "Button"
 ```
 
-##### Options
+## Options
 ```bash
 # Defining props
 rails generate kit "Button" --props text variant disabled
@@ -14,7 +14,7 @@ When passing the props option through the generator, the Kit Class is generated 
 
 *Note: This functionality does not yet exist for react. React props much be added manually for now.*
 
-##### Defining props with type
+#### Defining props with type
 ```bash
 # Defining props with type
 rails generate kit "Button" --props text:string variant:array disabled:boolean
@@ -38,13 +38,13 @@ end
 ```
 
 
-### Rails Kit
+## Rails Kit
 ```bash
 Create RAILS kit? (y/N)
 # If your kit will need a rails version, type `y` and hit enter
 ```
 
-### React Kit
+## React Kit
 ```bash
 Create REACT kit? (y/N)
 # If your kit will need a react version, type `y` and hit enter

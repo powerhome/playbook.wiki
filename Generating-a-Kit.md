@@ -30,13 +30,13 @@ end
 
 # Example string prop type
 def text
-  default_value(configured_title, "")
+  default_value(configured_title, "default value")
 end
 
 # Example array prop type
 def variant
   variant_options = %w(option1 option2)
-  one_of_value(configured_variant, variant_options, "")
+  one_of_value(configured_variant, variant_options, "default value")
 end
 ```
 

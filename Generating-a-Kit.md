@@ -47,7 +47,7 @@ Create REACT kit? (y/N)
 # If your kit will need a react version, type `y` and hit enter
 ```
 
-## Files
+# Files Generated
 The kit generator creates all the files and imports a base kit needs, and is a great way to get started.
 
 #### All kits

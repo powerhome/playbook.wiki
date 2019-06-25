@@ -54,7 +54,7 @@ Create REACT kit? (y/N)
 ```
 
 # Files Generated
-The kit generator creates all the files and imports a base kit needs, and is a great way to get started.
+The kit generator creates all the files and imports a base kit needs.
 
 #### All kits
 * Added to the main menu in `config/data/menu.yml`

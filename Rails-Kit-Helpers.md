@@ -62,7 +62,14 @@ def adjusted_value(value, adjusted_value, default_value)
 end
 ```
 
-### Concat Value
+#### Example Usage
+```rb
+def title
+  adjusted_value(configured_title, "#{configured_title}_class", "default_class")
+end
+```
+
+## Concat Value
 Concat two values together. 
 An example usage of this would be for classname. A user can pass in additional classes that will concat with classes defined within kit html partial.
 
@@ -72,13 +79,37 @@ def concat_value(value, value_2)
 end
 ```
 
-### Merge Value
+#### Example Usage
+```erb
+# my_kit.html.erb
+<%= content_tag(:"#{object.tag}", object.text, 
+    class: object.classname("pb_my_kit")) %>
+
+# my_kit.rb
+def classname(ui_classes="")
+  self.concat_value(configured_classname, ui_classes)
+end
+```
+
+## Merge Value
 Merge two objects. An example usage of this would be for data. A user can pass in additional html data attributes `<div data-foo="bar"></div>`, and it will merge with any data-attributes defined within the kit html partial.
 
 ```rb
 def merge_value(value, value_2)
   value_2 ||= {}
   self.is_set?(value) ? value.merge(value_2) : value_2
+end
+```
+
+#### Example Usage
+```erb
+# my_kit.html.erb
+<%= content_tag(:"#{object.tag}", object.text, 
+    class: object.data({foo: "bar"})) %>
+
+# my_kit.rb
+def data(ui_data={})
+  self.merge_value(configured_data, ui_data)
 end
 ```
 

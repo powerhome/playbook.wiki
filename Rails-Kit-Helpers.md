@@ -21,6 +21,7 @@ end
 
 #### Example usage
 ```rb
+# my_kit.rb
 def title 
     if is_string?
         # your code
@@ -45,6 +46,7 @@ end
 
 #### Example usage
 ```rb
+# my_kit.rb
 def title 
     if is_set?
         # your code

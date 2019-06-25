@@ -19,6 +19,15 @@ def one_of?(value, options = [])
 end
 ```
 
+#### Example usage
+```rb
+def title 
+    if is_string?
+        # your code
+    end
+end
+```
+
 # Validation
 There are also additional validation helpers:
 
@@ -31,6 +40,15 @@ end
 ## If the prop value has been set
 def is_set?(value)
   value != default_configuration
+end
+```
+
+#### Example usage
+```rb
+def title 
+    if is_set?
+        # your code
+    end
 end
 ```
 

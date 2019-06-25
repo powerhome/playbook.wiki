@@ -24,7 +24,7 @@ end
 # my_kit.rb
 def title 
     if is_string? configured_title
-        # your code
+        # ...
     end
 end
 ```
@@ -49,7 +49,7 @@ end
 # my_kit.rb
 def title 
     if is_set? configured_title
-        # your code
+        # ...
     end
 end
 ```

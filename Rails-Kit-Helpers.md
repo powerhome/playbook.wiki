@@ -1,8 +1,10 @@
-```rb
-def is_true?(value)
-  self.is_boolean?(value) && value == true
-end
+# Kit Class Helpers
+These are the available helpers for Kit Class.
 
+## Type Checking
+For all kits, the following helpers are available for type checking of a given prop.
+
+```rb
 def is_string?(value)
   value.is_a? String
 end
@@ -18,12 +20,24 @@ end
 def one_of?(value, options = [])
   options.include? value
 end
+```
+
+## Validation
+There are also additional validation helpers:
+
+```rb
+def is_true?(value)
+  self.is_boolean?(value) && value == true
+end
 
 def is_set?(value)
   value != default_configuration
 end
+```
 
-#============= Default value =============
+## Setting Default Values
+
+```rb
 def default_value(value, default_value)
   self.is_set?(value) ? value : default_value
 end

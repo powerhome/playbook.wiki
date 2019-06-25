@@ -37,7 +37,7 @@ end
 ## Setting Default Values
 There are many cases where we will want to set a default value if a prop value has not been set. 
 
-#### Default value
+### Default value
 If a prop value has not been set, provide a default value
 
 ```rb
@@ -46,7 +46,14 @@ def default_value(value, default_value)
 end
 ```
 
-#### Adjusted Value
+#### Example Usage
+```rb
+def title
+  default_value(configured_title, "Enter title")
+end
+```
+
+### Adjusted Value
 If a prop value been set, adjust value - or show default value
 
 ```rb
@@ -55,7 +62,7 @@ def adjusted_value(value, adjusted_value, default_value)
 end
 ```
 
-#### Concat Value
+### Concat Value
 Concat two values together. 
 An example usage of this would be for classname. A user can pass in additional classes that will concat with classes defined within kit html partial.
 
@@ -65,7 +72,7 @@ def concat_value(value, value_2)
 end
 ```
 
-#### Merge Value
+### Merge Value
 Merge two objects. An example usage of this would be for data. A user can pass in additional html data attributes `<div data-foo="bar"></div>`, and it will merge with any data-attributes defined within the kit html partial.
 
 ```rb
@@ -75,7 +82,7 @@ def merge_value(value, value_2)
 end
 ```
 
-#### One of Value
+### One of Value
 Validate that the user has passed in a valid value, based on an array of options. If the value does not match available options, default to the default value passed.
 
 ```rb
@@ -88,7 +95,7 @@ def one_of_value(value, options = [], default = "")
 end
 ```
 
-#### True Value
+### True Value
 If value passed by user is true, show true value, else show false.
 
 ```rb
@@ -101,7 +108,7 @@ def true_value(value, true_value = "", false_value = "")
 end
 ```
 
-#### False Value
+### False Value
 If value passed by user is false, show false value, else show true.
 
 ```rb

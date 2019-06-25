@@ -23,35 +23,43 @@ end
 There are also additional validation helpers:
 
 ```rb
+## If the prop value is a valid boolean and is true
 def is_true?(value)
   self.is_boolean?(value) && value == true
 end
 
+## If the prop value has been set
 def is_set?(value)
   value != default_configuration
 end
 ```
 
 ## Setting Default Values
+There are many cases where we will want to set a default value if a prop value has not been set. 
 
 ```rb
+# If a prop value has not been set, provide a default value
 def default_value(value, default_value)
   self.is_set?(value) ? value : default_value
 end
 
+# If a prop value been set, adjust value - or show default value
 def adjusted_value(value, adjusted_value, default_value)
   self.is_set?(value) ? adjusted_value : default_value
 end
 
+# Concat two values together. An example usage of this would be for classname. A user can pass in additional classes that will concat with classes defined within kit html partial.
 def concat_value(value, value_2)
   self.is_set?(value) ? value_2+" "+value : value_2
 end
 
+# Merge two objects. An example usage of this would be for data. A user can pass in additional html data attributes `<div data-foo="bar"></div>`, and it will merge with any data-attributes defined within the kit html partial.
 def merge_value(value, value_2)
   value_2 ||= {}
   self.is_set?(value) ? value.merge(value_2) : value_2
 end
 
+# Validate that the user has passed in a valid value, based on an array of options. If the value does not match available options, default to the default value passed.
 def one_of_value(value, options = [], default = "")
   if self.is_set?(value)
     options.include?(value) ? value : default
@@ -60,6 +68,7 @@ def one_of_value(value, options = [], default = "")
   end
 end
 
+# If value passed by user is true, show true value, else show false.
 def true_value(value, true_value = "", false_value = "")
   if self.is_set?(value)
     is_true?(value) ? true_value : false_value
@@ -68,6 +77,7 @@ def true_value(value, true_value = "", false_value = "")
   end
 end
 
+# If value passed by user is false, show false value, else show true.
 def false_value(value, false_value = "", true_value = "")
   if self.is_set?(value)
     is_true?(value) ? true_value : false_value

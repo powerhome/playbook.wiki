@@ -64,8 +64,8 @@ end
 
 #### Example Usage
 ```rb
-def title
-  adjusted_value(configured_title, "#{configured_title}_class", "default_class")
+def variant_class
+  adjusted_value(configured_variant, "#{configured_variant}_class", "default_class")
 end
 ```
 
@@ -84,7 +84,9 @@ end
 # my_kit.html.erb
 <%= content_tag(:"#{object.tag}", object.text, 
     class: object.classname("pb_my_kit")) %>
+```
 
+```rb
 # my_kit.rb
 def classname(ui_classes="")
   self.concat_value(configured_classname, ui_classes)
@@ -106,14 +108,16 @@ end
 # my_kit.html.erb
 <%= content_tag(:"#{object.tag}", object.text, 
     class: object.data({foo: "bar"})) %>
+```
 
+```rb
 # my_kit.rb
 def data(ui_data={})
   self.merge_value(configured_data, ui_data)
 end
 ```
 
-### One of Value
+## One of Value
 Validate that the user has passed in a valid value, based on an array of options. If the value does not match available options, default to the default value passed.
 
 ```rb

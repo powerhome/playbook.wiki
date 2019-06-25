@@ -130,7 +130,16 @@ def one_of_value(value, options = [], default = "")
 end
 ```
 
-### True Value
+#### Example usage
+```rb
+def variant
+  variant_options = %w(option1 option2)
+  one_of_value(configured_variant, variant_options, "default value")
+end
+```
+
+
+## True Value
 If value passed by user is true, show true value, else show false.
 
 ```rb
@@ -143,7 +152,14 @@ def true_value(value, true_value = "", false_value = "")
 end
 ```
 
-### False Value
+#### Example usage
+```rb
+def active
+  true_value(configured_active, "is_active", "is_inactive")
+end
+```
+
+## False Value
 If value passed by user is false, show false value, else show true.
 
 ```rb
@@ -153,5 +169,12 @@ def false_value(value, false_value = "", true_value = "")
   else
     false_value
   end
+end
+```
+
+#### Example usage
+```rb
+def active
+  false_value(configured_active, "is_inactive", "is_active")
 end
 ```

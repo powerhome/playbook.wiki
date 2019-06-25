@@ -1,6 +1,3 @@
-# Kit Class Helpers
-These are the available helpers for Kit Class.
-
 ## Type Checking
 For all kits, the following helpers are available for type checking of a given prop.
 

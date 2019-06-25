@@ -1,4 +1,4 @@
-## Type Checking
+# Type Checking
 For all kits, the following helpers are available for type checking of a given prop.
 
 ```rb
@@ -19,7 +19,7 @@ def one_of?(value, options = [])
 end
 ```
 
-## Validation
+# Validation
 There are also additional validation helpers:
 
 ```rb
@@ -34,10 +34,10 @@ def is_set?(value)
 end
 ```
 
-## Setting Default Values
+# Setting Default Values
 There are many cases where we will want to set a default value if a prop value has not been set. 
 
-### Default value
+## Default value
 If a prop value has not been set, provide a default value
 
 ```rb
@@ -53,7 +53,7 @@ def title
 end
 ```
 
-### Adjusted Value
+## Adjusted Value
 If a prop value been set, adjust value - or show default value
 
 ```rb

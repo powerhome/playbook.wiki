@@ -12,7 +12,7 @@ rails generate kit "Button" --props text variant disabled
 ```
 When passing the props option through the generator, the Kit Class is generated will all props ready to use in Rails HTML Partial. 
 
-*Note: This functionality does not yet exist for react. React props much be added manually for now.*
+*Note: This functionality does not yet exist for react. React props must be added manually within your JSX component for now.*
 
 #### Defining props with type
 ```bash

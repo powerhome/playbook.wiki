@@ -23,14 +23,17 @@ rails generate kit "Button" --props text:string variant:array disabled:boolean
 When props with type is passed through the generator, it will kickstart your Kit Class in `my_kit.rb` by providing base validation.
 
 ```rb
+# Example boolean prop type
 def disabled
   true_value(configured_active, "true value", "false value")
 end
 
+# Example string prop type
 def text
   default_value(configured_title, "")
 end
 
+# Example array prop type
 def variant
   variant_options = %w(option1 option2)
   one_of_value(configured_variant, variant_options, "")

@@ -135,7 +135,7 @@ end
 ```erb
 # my_kit.html.erb
 <%= content_tag(:"#{object.tag}", object.text, 
-    class: object.data({foo: "bar"})) %>
+    data: object.data({foo: "bar"})) %>
 ```
 
 ```rb

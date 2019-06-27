@@ -78,4 +78,4 @@ Here the user is passing in an PbIcon kit with text to a PbButton kit:
 <% end %>
 ```
 
-The difference between this option and the one above is that the user could pass in an image and text, or a heading. Anything that is passed into the block, will appear in where `<%= object.yield(context: self) %>` is defined in the kit rails html partial.
+The difference between this option and the one above is that the user could pass in an image and text, or a heading. Anything that is passed into the block, will appear in where `<%= object.yield(context: self) %>` is defined in the kit rails html partial. But in the example above, we are stating an image is expected as an option, and have a specific way to use/place it within the kit.

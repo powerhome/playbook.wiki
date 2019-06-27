@@ -63,3 +63,19 @@ end
 ```
 
 # Kit through block syntax
+If you want your users to have the ability to pass in any other kits as content, you would want to use the block syntax.
+
+This requires less setup, as we don't need to specifically define kits to be passed. They can pass anything.
+
+## Example
+In this example, a user can pass in any kit or HTML within the block.
+Here the user is passing in an icon:
+
+```erb
+<%= pb_rails("button") do %>
+  <%= pb_rails("icon", props: { icon: "users", fixed_width: true }) %>
+  <span>Button with Block Content</span>
+<% end %>
+```
+
+The difference between this option and the one above is that the user could pass in an image and text, or a heading. Anything that is passed into the block, will appear in where `<%= object.yield(context: self) %>` is defined in the kit rails html partial.

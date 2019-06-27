@@ -3,10 +3,10 @@
 ## Example
 You can setup your kit to accept other kits through a prop.
 
-An example of this would be to extend `PBImage` with `PBAvatar`.  We want our avatar kit to use the image kit, but apply our own styling to the avatar kit.
+An example of this would be to extend `PbImage` with `PbAvatar`.  We want our avatar kit to use the image kit, but apply our own styling to the avatar kit.
 
-#### Example Usage of PBAvatar
-The user can now pass in all PBImage props to image, like below:
+#### Example Usage of PbAvatar
+The user can now pass in all PbImage props to image, like below:
 
 ```erb
 <%= pb_rails("avatar", props: {
@@ -18,10 +18,10 @@ The user can now pass in all PBImage props to image, like below:
 
 ## How to Guide
 
-#### Setting up our PBAvatar Class to handle `image` prop to take in PBImage props
+#### Setting up our PbAvatar Class to handle `image` prop to take in PbImage props
 
 ```rb
-# Add image to PBAvatar PROPS
+# Add image to PbAvatar PROPS
 PROPS = [:configured_aria,
             :configured_classname,
             :configured_data,
@@ -32,7 +32,7 @@ PROPS = [:configured_aria,
 ```
 
 ```rb
-# Add image to PBAvatar Class initializer
+# Add image to PbAvatar Class initializer
 def initialize( # other props ...
               image: default_configuration)
   # other props ...

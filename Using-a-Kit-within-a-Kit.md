@@ -9,7 +9,8 @@ We want our PbAvatar kit to use the PbImage kit, and utilize all of it's props.
 * We don't want to re-construct an image with all of it's options
 * We don't want to have to re-initialize all the props through PbAvatar
 
-Expected Result:
+
+**Expected Result:**
 ```html
 <div class="pb_avatar_xs" title="Terry Johnson">
     <img src="http://image-to-terry-avatar.jpg" />

@@ -14,6 +14,8 @@ An example of this would be to extend `PBImage` with `PBAvatar`.  We want our av
   }) %>
 ```
 
+## How to Guide
+
 #### Setting up our PBAvatar Class to handle `image` prop to take in PBImage props
 
 ```rb
@@ -44,6 +46,18 @@ def image
         ApplicationController.renderer.render(partial: pb_image, as: :object)
     end
 end
+```
+
+#### Displaying the image in avatar rails html partial
+
+```erb
+<%= content_tag(:div,
+    id: object.id,
+    data: object.data(initials: object.initials),
+    class: object.classname(object.kit_class),
+    aria: object.aria) do %>
+  <%= object.image %> # <------ This tag displays the image
+<% end %>
 ```
 
 # Kit through block syntax

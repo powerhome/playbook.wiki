@@ -5,6 +5,13 @@ You can setup your kit to accept other kits through a prop.
 
 An example of this would be to extend `PbImage` with `PbAvatar`.  We want our PbAvatar kit to use the PbImage kit. But we don't want to re-create the image kit, or have to re-initialize all the props.
 
+Expected Result:
+```html
+<div class="pb_avatar_xs" title="Terry Johnson">
+    <img src="http://image-to-terry-avatar.jpg" />
+</div>
+```
+
 #### Example Usage of PbAvatar
 The user can now pass in all PbImage props to image, like below:
 
@@ -12,7 +19,7 @@ The user can now pass in all PbImage props to image, like below:
 <%= pb_rails("avatar", props: {
     name: "Terry Johnson",
     size: "xs",
-    image: {url: "https://randomuser.me/api/portraits/men/44.jpg"}
+    image: {url: "http://image-to-terry-avatar.jpg"}
   }) %>
 ```
 

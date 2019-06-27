@@ -11,7 +11,7 @@ We want our PbAvatar kit to use the PbImage kit, and utilize all of it's props.
 **Expected Result:**
 ```html
 <div class="pb_avatar_xs" title="Terry Johnson">
-    <img src="http://image-to-terry-avatar.jpg" />
+    <img src="http://image-to-terry-avatar.jpg" alt="Terry's Avatar" />
 </div>
 ```
 
@@ -22,7 +22,7 @@ The user can now pass in all PbImage props to image, like below:
 <%= pb_rails("avatar", props: {
     name: "Terry Johnson",
     size: "xs",
-    image: {url: "http://image-to-terry-avatar.jpg"}
+    image: {url: "http://image-to-terry-avatar.jpg", alt: "Terry's Avatar"}
   }) %>
 ```
 

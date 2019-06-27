@@ -63,13 +63,13 @@ end
 ```
 
 # Kit through block syntax
-If you want your users to have the ability to pass in any other kits as content, you would want to use the block syntax.
+If you want your users to have the ability to pass in any kits or HTML as content, you would want to use the block syntax.
 
-This requires less setup, as we don't need to specifically define kits to be passed. They can pass anything.
+This requires less setup, as we don't need to specifically define kits to be passed. They can pass *anything*.
 
 ## Example
 In this example, a user can pass in any kit or HTML within the block.
-Here the user is passing in an icon:
+Here the user is passing in an PbIcon kit with text to a PbButton kit:
 
 ```erb
 <%= pb_rails("button") do %>

@@ -3,7 +3,7 @@
 ## Example
 You can setup your kit to accept other kits through a prop.
 
-An example of this would be extending `PbImage` with `PbAvatar`.  We want our PbAvatar kit to use the PbImage kit, and utilize all of it's props. But we don't want to re-create the image kit, or have to re-initialize all the props.
+An example of this would be extending `PbImage` with `PbAvatar`.  We want our PbAvatar kit to use the PbImage kit, and utilize all of it's props. But we don't want to re-create the image with all of it's options, or have to re-initialize all the props.
 
 Expected Result:
 ```html

@@ -22,12 +22,7 @@ The user can now pass in all PbImage props to image, like below:
 
 ```rb
 # Add image to PbAvatar PROPS
-PROPS = [:configured_aria,
-            :configured_classname,
-            :configured_data,
-            :configured_id,
-            :configured_name,
-            :configured_size,
+PROPS = [# other props ...
             :configured_image].freeze
 ```
 

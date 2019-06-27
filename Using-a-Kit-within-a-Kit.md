@@ -17,7 +17,27 @@ An example of this would be to extend `PBImage` with `PBAvatar`.  We want our av
 #### Setting up our PBAvatar Class to handle `image` prop to take in PBImage props
 
 ```rb
-# Define view method for object.image
+# Add image to PBAvatar PROPS
+PROPS = [:configured_aria,
+            :configured_classname,
+            :configured_data,
+            :configured_id,
+            :configured_name,
+            :configured_size,
+            :configured_image].freeze
+```
+
+```rb
+# Add image to PBAvatar Class initializer
+def initialize( # other props ...
+              image: default_configuration)
+  # other props ...
+  self.configured_image = image
+end
+```
+
+```rb
+# Define view method to display object.image
 def image
     if is_set? configured_image
         pb_image = Playbook::PbImage::Image.new(configured_image)

@@ -1,8 +1,6 @@
 # Kit as a prop
 
 ## Example
-You can setup your kit to accept other kits through a prop.
-
 An example of this would be extending `PbImage` with `PbAvatar`.  
 
 We want our PbAvatar kit to use the PbImage kit, and utilize all of it's props. 

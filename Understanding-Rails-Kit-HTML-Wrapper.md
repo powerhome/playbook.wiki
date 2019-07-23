@@ -28,7 +28,7 @@ The below examples are for a div.
 #### Setting default id
 ```
 # Adds id="my_chart" to kit by default
-# User can override kit class
+# User can override kit id
 <%= content_tag(:div, "",
     id: object.id("my_chart"),
     data: object.data,

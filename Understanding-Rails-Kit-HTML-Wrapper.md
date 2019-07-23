@@ -54,7 +54,7 @@ The below examples are for a div.
     class: object.classname) %>
 ```
 
-#### User adding custom data attributes
+#### User adding additional custom data attributes
 ```
 # User added data-toggle="#hello" to the kit
 <%= pb_rails("my_kit", props: { data: { toggle:"#hello" } }) %>
@@ -73,7 +73,7 @@ The below examples are for a div.
     class: object.classname("class-1 class-2")) %>
 ```
 
-#### User adding custom data attributes
+#### User adding additional custom classes
 ```
 # User added class="my-custom-class"
 <%= pb_rails("my_kit", props: { classname: "my-custom-class" }) %>

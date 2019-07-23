@@ -6,7 +6,7 @@ To prevent unintended style bleed, we should try to follow these guidelines:
 
 **DO**
 ```scss
-.pb_my_kit {
+[class^=pb_my_kit] {
     border: 1px solid green;
 
     .avatar {

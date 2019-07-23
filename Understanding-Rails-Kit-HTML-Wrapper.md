@@ -3,11 +3,22 @@ For all kits, we want the user to be able to add their own **id**, **data-attrib
 To do this, we have to write our kit html element in a specific way.  
 The below examples are for a div.
 
+### Simple kit
 ```
 <%= content_tag(:div, "",
     id: object.id,
     data: object.data,
     class: object.classname) %>
+```
+
+### Kit with content
+```
+<%= content_tag(:div,
+    id: object.id,
+    data: object.data,
+    class: object.classname) do %>
+  <!-- content here -->
+<% end %>
 ```
 
 ---

@@ -12,6 +12,7 @@
 
 #### User overriding id 
 ```
+# User changing id to "custom-id"
 <%= pb_rails("my_kit", props: { id="custom-id" }) %>
 ```
 

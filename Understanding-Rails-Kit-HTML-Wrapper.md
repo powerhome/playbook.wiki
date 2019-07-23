@@ -32,7 +32,7 @@
 #### User adding custom data attributes
 ```
 # User added data-toggle="#hello" to the kit
-<%= pb_rails("my_kit", props: { data: {toggle:"#hello"} }) %>
+<%= pb_rails("my_kit", props: { data: { toggle:"#hello" } }) %>
 ```
 
 

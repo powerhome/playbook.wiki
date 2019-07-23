@@ -61,7 +61,7 @@ The below examples are for a div.
 ```
 
 
-## Kit: Set default kit classes
+## Kit: classes
 
 #### Setting default class
 ```

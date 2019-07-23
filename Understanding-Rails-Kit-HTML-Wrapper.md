@@ -1,5 +1,6 @@
-## Kit: Set default kit id
+## Kit: id
 
+#### Setting default id
 ```
 # Adds id="my_chart" to kit by default
 # User can override kit class
@@ -9,9 +10,15 @@
     class: object.classname) %>
 ```
 
+#### User overriding id 
+```
+<%= pb_rails("my_kit", props: { id="custom-id" }) %>
+```
 
-## Kit: Set default kit data-attributes
 
+## Kit: data attribues
+
+#### Setting default data-attributes
 ```
 # Adds data-foo="bar" to kit by default
 # user can add additional data attributes
@@ -21,9 +28,16 @@
     class: object.classname) %>
 ```
 
+#### User adding custom data attributes
+```
+# User added data-toggle="#hello" to the kit
+<%= pb_rails("my_kit", props: { data={toggle:"#hello"} }) %>
+```
+
 
 ## Kit: Set default kit classes
 
+#### Setting default class
 ```
 # Adds class="class-1 class-2" to kit by default
 # User can add their own additional classes
@@ -31,4 +45,10 @@
     id: object.id,
     data: object.data,
     class: object.classname("class-1 class-2")) %>
+```
+
+#### User adding custom data attributes
+```
+# User added class="my-custom-class"
+<%= pb_rails("my_kit", props: { classname="my-custom-class" }) %>
 ```

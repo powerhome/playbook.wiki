@@ -1,6 +1,6 @@
 For all kits, we want the user to be able to add their own **id**, **data-attributes** and **classes**.
 
-To do this, we have to write our kit wrapping elements in a specific way.  
+To do this, we have to write our kit html element in a specific way.  
 The below examples are for a div.
 
 ```

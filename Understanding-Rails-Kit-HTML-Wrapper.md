@@ -78,3 +78,7 @@ The below examples are for a div.
 # User added class="my-custom-class"
 <%= pb_rails("my_kit", props: { classname: "my-custom-class" }) %>
 ```
+
+---
+
+The methods for these default props are defined in [PbKit::Base](https://github.com/powerhome/playbook/blob/master/app/pb_kits/playbook/pb_kit/base.rb).

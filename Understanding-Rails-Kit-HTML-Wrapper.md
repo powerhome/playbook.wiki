@@ -13,7 +13,7 @@
 #### User overriding id 
 ```
 # User changing id to "custom-id"
-<%= pb_rails("my_kit", props: { id="custom-id" }) %>
+<%= pb_rails("my_kit", props: { id: "custom-id" }) %>
 ```
 
 
@@ -32,7 +32,7 @@
 #### User adding custom data attributes
 ```
 # User added data-toggle="#hello" to the kit
-<%= pb_rails("my_kit", props: { data={toggle:"#hello"} }) %>
+<%= pb_rails("my_kit", props: { data: {toggle:"#hello"} }) %>
 ```
 
 
@@ -51,5 +51,5 @@
 #### User adding custom data attributes
 ```
 # User added class="my-custom-class"
-<%= pb_rails("my_kit", props: { classname="my-custom-class" }) %>
+<%= pb_rails("my_kit", props: { classname: "my-custom-class" }) %>
 ```

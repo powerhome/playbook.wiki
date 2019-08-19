@@ -1,6 +1,6 @@
 # 1
-## Webpacker::Manifest::MissingEntryError at /kits/button
-## Webpacker can't find main in /home/app/src/lib/../public/packs/manifest.json.
+Webpacker::Manifest::MissingEntryError at /kits/button
+Webpacker can't find main in /home/app/src/lib/../public/packs/manifest.json.
 
 
 

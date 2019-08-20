@@ -2,10 +2,13 @@
 
 #### Error:
 ```
+# Error displayed in browser
 Description:
 Webpacker::Manifest::MissingEntryError at /kits/button
 Webpacker can't find main in /home/app/src/lib/../public/packs/manifest.json.
 ```
+
+![Missing Manifest Error](https://d2rsw2kbemic8w.cloudfront.net/items/112K220w0b1M0k0F1X1B/Image%202019-08-20%20at%2012.53.39%20PM.png)
 
 #### Solution #1
 This error is most often seen if you try to load [http://localhost:8080](http://localhost:8080) in the browser before webpacker has finished compiling assets.

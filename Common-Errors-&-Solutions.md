@@ -55,7 +55,7 @@ $ exit
 $ make start
 ```
 
-## Server Already Running, PID error
+## ERROR: Server Already Running, PID error
 
 #### Solution:
 

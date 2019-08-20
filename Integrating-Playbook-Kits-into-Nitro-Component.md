@@ -34,8 +34,18 @@ Within your Nitro Component, add the following lines to the `application_control
 These lines give your component access to use Playbook Helpers such as `pb_rails()` which renders the Playbook kit, as well as the ability to find kit partials within the Playbook gem.
 
 ```ruby
-# components/YOUR_COMPONENT_NAME/application_controller.rb
+# components/YOUR_COMPONENT_NAME/app/controllers/application_controller.rb
 
 helper Playbook::PbKitHelper
 append_view_path Playbook::Engine.root + "app/pb_kits/playbook"
+```
+
+
+## Add a test Playbook Kit
+In your nitro component, in a view add a test kit to make sure Playbook is integrated correctly.
+
+```
+# components/YOUR_COMPONENT_NAME/app/views/index.html
+
+<%= pb_rails("title", props: { text: "HELLO!!!!" }) %>
 ```

@@ -7,6 +7,21 @@ Update playbook to latest stable version in NitroTheme gemspec, [components/nitr
 s.add_dependency "playbook_ui", "2.8.3"
 ```
 
+## Add Playbook Kit Styles
+Check to be sure the styles for the needed Playbook kits are imported into NitroTheme application.scss, [components/nitro_theme/app/assets/stylesheets/nitro_theme/application.scss](#)
+
+```scss
+# components/nitro_theme/app/assets/stylesheets/nitro_theme/application.scss
+
+/* Include Playbook SCSS in Nitro Theme */
+@import "tokens/spacing";
+@import "pb_caption/caption";
+@import "pb_vertical_nav/vertical_nav";
+@import "pb_card/card";
+@import "pb_button/button";
+@import "pb_dashboard_value/dashboard_value";
+```
+
 ## Bundle All Nitro Components
 Bundle all nitro components so the change in Nitro Theme is recognized
 

@@ -1,3 +1,8 @@
+<div style="background:red;color:white;font-weight:bold;padding:15px;width:100%;display:block">
+WARNING!
+</div>
+
+
 ## Update Playbook Version
 Update playbook to latest stable version in [nitro_theme.gemspec](#)
 

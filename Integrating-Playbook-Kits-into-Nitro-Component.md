@@ -26,7 +26,7 @@ Check to be sure the styles for the needed Playbook kits are imported into Nitro
 Bundle all nitro components so the change in Nitro Theme is recognized
 
 ```bash
-$ components/do.sh bundle —quiet
+$ components/do.sh bundle
 ```
 
 ## Add Playbook Helpers to Nitro Component

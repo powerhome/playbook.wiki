@@ -12,6 +12,7 @@ Check to be sure the styles for the needed Playbook kits are imported into Nitro
 
 ```scss
 /* components/nitro_theme/app/assets/stylesheets/nitro_theme/application.scss */
+
 @import "tokens/spacing";
 @import "pb_caption/caption";
 @import "pb_vertical_nav/vertical_nav";

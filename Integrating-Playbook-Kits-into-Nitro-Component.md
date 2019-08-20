@@ -8,6 +8,8 @@ Playbook 2.8.x is dependent on Nitro Webpacker Upgrade in [PR #12193](https://gi
 
 ---
 
+# Playbook Integration Guide
+
 ## Update Playbook Version
 Update playbook to latest stable version in [nitro_theme.gemspec](#)
 

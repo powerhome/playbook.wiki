@@ -1,10 +1,33 @@
-# 1. Missing Manifest error
+## 1. Missing Manifest error in browser
+
+#### Error:
+```
 Description:
 Webpacker::Manifest::MissingEntryError at /kits/button
 Webpacker can't find main in /home/app/src/lib/../public/packs/manifest.json.
+```
+
+#### Solution: 
+
+##### Solution #1
+This error is most often seen if you try to load [http://localhost:8080](http://localhost:8080) in the browser before webpacker has finished compiling assets.
+
+Make sure to wait for your terminal to display `Compiled Successfully` as the last line before loading in browser window.
 
 
-Solution: 
+##### Solution #2
+If you did wait for terminal to display `Compiled Successfully`, but still see the error in your browser...
+
+Open terminal, and scroll up. Do you see a lot of SCSS errors referring to `node-sass` requiring a rebuild?
+
+```bash
+# In terminal run the following commands
+$ make shell
+$ yarn add --force node-sass
+$ exit
+$ make start
+```
+
 
 # 2. Rebuild Node-Sass error
 Description:

@@ -1,6 +1,6 @@
-<div style="background:red;color:white;font-weight:bold;padding:15px;width:100%;display:block">
-WARNING!
-</div>
+```diff
+- WARNING! Playbook 2.8.x is dependent on [PR #12193](https://github.com/powerhome/nitro-web/pull/12193)
+```
 
 
 ## Update Playbook Version

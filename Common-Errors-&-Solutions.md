@@ -19,7 +19,7 @@ Make sure to wait for your terminal to display `Compiled Successfully` as the la
 #### Solution #2
 If you did wait for terminal to display `Compiled Successfully`, but still see the error in your browser...
 
-Open terminal, and scroll up. Do you see a lot of SCSS errors referring to `node-sass` requiring a rebuild?
+Open terminal, and scroll up. Do you see a lot of SCSS errors referring to `node-sass` requiring a rebuild or Node Sass could not find a binding?
 
 ```bash
 # In terminal run the following commands

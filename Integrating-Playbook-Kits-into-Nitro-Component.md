@@ -1,5 +1,3 @@
-## WARNING: Playbook 2.8.x
-
 ```diff
 - WARNING! Playbook 2.8.x is dependent on Nitro PR #12193
 ```

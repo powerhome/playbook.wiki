@@ -54,7 +54,7 @@ append_view_path Playbook::Engine.root + "app/pb_kits/playbook"
 ## Add a test Playbook Kit
 In your nitro component, in a view add a test kit to make sure Playbook is integrated correctly.
 
-```
+```erb
 # components/YOUR_COMPONENT_NAME/app/views/index.html
 
 <%= pb_rails("title", props: { text: "HELLO!!!!" }) %>

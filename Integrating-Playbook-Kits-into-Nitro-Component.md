@@ -1,5 +1,5 @@
 ## Update Playbook Version
-Update playbook to latest stable version in NitroTheme gemspec, [components/nitro_theme/nitro_theme.gemspec](#)
+Update playbook to latest stable version in [nitro_theme.gemspec](#)
 
 ```ruby
 # components/nitro_theme/nitro_theme.gemspec
@@ -8,7 +8,7 @@ s.add_dependency "playbook_ui", "2.8.3"
 ```
 
 ## Add Playbook Kit Styles
-Check to be sure the styles for the needed Playbook kits are imported into NitroTheme application.scss, [components/nitro_theme/app/assets/stylesheets/nitro_theme/application.scss](#)
+Check to be sure the styles for the needed Playbook kits are imported into NitroTheme [application.scss](#)
 
 ```scss
 # components/nitro_theme/app/assets/stylesheets/nitro_theme/application.scss

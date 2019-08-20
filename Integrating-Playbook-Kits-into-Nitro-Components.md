@@ -9,7 +9,7 @@ Playbook 2.8.x is dependent on Nitro Webpacker Upgrade in [PR #12193](https://gi
 # Playbook Integration Guide
 
 ## Update Playbook Version
-Update playbook to latest stable version in [nitro_theme.gemspec](#)
+Update playbook to latest stable version in [nitro_theme.gemspec](https://github.com/powerhome/nitro-web/blob/master/components/nitro_theme/nitro_theme.gemspec)
 
 ```ruby
 # components/nitro_theme/nitro_theme.gemspec
@@ -18,7 +18,7 @@ s.add_dependency "playbook_ui", "2.8.3"
 ```
 
 ## Add Playbook Kit Styles
-Check to be sure the styles for the needed Playbook kits are imported into NitroTheme [application.scss](#)
+Check to be sure the styles for the needed Playbook kits are imported into NitroTheme [application.scss](https://github.com/powerhome/nitro-web/blob/master/components/nitro_theme/app/assets/stylesheets/nitro_theme/application.scss)
 
 ```scss
 /* components/nitro_theme/app/assets/stylesheets/nitro_theme/application.scss */

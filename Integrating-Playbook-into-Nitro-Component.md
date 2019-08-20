@@ -3,6 +3,7 @@ Update playbook to latest stable version in NitroTheme gemspec, [components/nitr
 
 ```ruby
 # components/nitro_theme/nitro_theme.gemspec
+
 s.add_dependency "playbook_ui", "2.8.3"
 ```
 
@@ -20,6 +21,7 @@ These lines give your component access to use Playbook Helpers such as `pb_rails
 
 ```ruby
 # components/YOUR_COMPONENT_NAME/application_controller.rb
+
 helper Playbook::PbKitHelper
 append_view_path Playbook::Engine.root + "app/pb_kits/playbook"
 ```

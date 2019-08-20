@@ -1,7 +1,7 @@
 ## ERROR: Missing Manifest error in browser
 
 #### Error:
-```
+```ruby
 # Error displayed in browser
 Description:
 Webpacker::Manifest::MissingEntryError at /kits/button
@@ -34,7 +34,7 @@ $ make start
 
 #### Error:
 
-```
+```bash
 # Error displayed in terminal
 $ webpacker_1  | Node Sass could not find a binding for your current environment: Linux 64-bit with Node.js 8.x
 $ webpacker_1  |
@@ -56,3 +56,9 @@ $ make start
 ```
 
 ## Server Already Running, PID error
+```bash
+make shell
+rm /home/app/src/spec/dummy/tmp/pids/server.pid
+exit
+make start
+```

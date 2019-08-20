@@ -56,6 +56,9 @@ $ make start
 ```
 
 ## Server Already Running, PID error
+
+#### Solution:
+
 ```bash
 # In terminal run the following commands
 $ make shell

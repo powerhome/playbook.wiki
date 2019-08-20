@@ -11,9 +11,7 @@ s.add_dependency "playbook_ui", "2.8.3"
 Check to be sure the styles for the needed Playbook kits are imported into NitroTheme [application.scss](#)
 
 ```scss
-# components/nitro_theme/app/assets/stylesheets/nitro_theme/application.scss
-
-/* Include Playbook SCSS in Nitro Theme */
+/* components/nitro_theme/app/assets/stylesheets/nitro_theme/application.scss */
 @import "tokens/spacing";
 @import "pb_caption/caption";
 @import "pb_vertical_nav/vertical_nav";

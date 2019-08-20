@@ -57,8 +57,9 @@ $ make start
 
 ## Server Already Running, PID error
 ```bash
-make shell
-rm /home/app/src/spec/dummy/tmp/pids/server.pid
-exit
-make start
+# In terminal run the following commands
+$ make shell
+$ rm /home/app/src/spec/dummy/tmp/pids/server.pid
+$ exit
+$ make start
 ```

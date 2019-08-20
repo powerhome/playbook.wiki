@@ -1,4 +1,4 @@
-## 1. Missing Manifest error in browser
+## ERROR: Missing Manifest error in browser
 
 #### Error:
 ```
@@ -30,16 +30,29 @@ $ make start
 ```
 
 
-# 2. Rebuild Node-Sass error
-Description:
-webpacker_1  | Node Sass could not find a binding for your current environment: Linux 64-bit with Node.js 8.x
-webpacker_1  |
-webpacker_1  | Found bindings for the following environments:
-webpacker_1  |   - OS X 64-bit with Node.js 8.x
-webpacker_1  |
-webpacker_1  | This usually happens because your environment has changed since running `npm install`.
-webpacker_1  | Run `npm rebuild node-sass` to download the binding for your current environment.
+## ERROR: Rebuild Node-Sass error
 
-Solution: 
+#### Error:
 
-# 3. Server Already Running, PID error
+```
+# Error displayed in terminal
+$ webpacker_1  | Node Sass could not find a binding for your current environment: Linux 64-bit with Node.js 8.x
+$ webpacker_1  |
+$ webpacker_1  | Found bindings for the following environments:
+$ webpacker_1  |   - OS X 64-bit with Node.js 8.x
+$ webpacker_1  |
+$ webpacker_1  | This usually happens because your environment has changed since running `npm install`.
+$ webpacker_1  | Run `npm rebuild node-sass` to download the binding for your current environment.
+```
+
+#### Solution: 
+
+```bash
+# In terminal run the following commands
+$ make shell
+$ yarn add --force node-sass
+$ exit
+$ make start
+```
+
+## Server Already Running, PID error

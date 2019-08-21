@@ -1,5 +1,8 @@
 # Welcome to the Playbook Wiki
 
+## Nitro
+* [Integrating Playbook Kits into Nitro Components](https://github.com/powerhome/playbook/wiki/Integrating-Playbook-Kits-into-Nitro-Components)
+
 ## Development Environment
 * [Common Errors & Solutions](https://github.com/powerhome/playbook/wiki/Common-Errors-&-Solutions)
 

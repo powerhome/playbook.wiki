@@ -1,5 +1,7 @@
 Playbook has a rake task to make releasing easier.
 
+If you are not an owner of the [`playbook_ui` gem](https://rubygems.org/gems/playbook_ui) and [`playbook_ui` package](https://www.npmjs.com/package/playbook_ui), then first ask a member of the UX to add you. You must have/create a free rubygems.org and npmjs.com account first.
+
 ## Update Playbook's Version
 
 ```rb
@@ -13,7 +15,7 @@ Provide the version you would like. After you have run this commit your changes 
 
 ## Releasing New Version
 
-Before running this confirm you are on *master*, that you have increased the version, and your version PR has been merged to *master*. Once *master* is ready, pull the latest and run the following commands:
+Before running this confirm you are on `master`, that you have increased the version, and your version PR has been merged to `master`. Once your PR is merged, checkout the `master` branch and pull in your changes. Next, run the following:
 
 ```rb
 make shell

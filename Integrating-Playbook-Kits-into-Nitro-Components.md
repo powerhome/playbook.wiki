@@ -2,6 +2,7 @@
 - WARNING! Playbook 2.8.x is dependent on Nitro PR #12193
 ```
 
+#### Details:
 Playbook 2.8.x is dependent on Nitro Webpacker Upgrade in [PR #12193](https://github.com/powerhome/nitro-web/pull/12193)
 
 ---

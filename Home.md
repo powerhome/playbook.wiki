@@ -16,4 +16,4 @@
 * [Kit Stylesheet](https://github.com/powerhome/playbook/wiki/Kit-Stylesheet)
 
 ## Sketch & Abstract
-* [Removing old libraries from abstract]()
+* [Removing old libraries from abstract](https://github.com/powerhome/playbook/wiki/Removing-old-libraries-from-Abstract)

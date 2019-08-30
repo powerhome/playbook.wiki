@@ -66,3 +66,22 @@ $ rm /home/app/src/spec/dummy/tmp/pids/server.pid
 $ exit
 $ make start
 ```
+
+## ERROR: Can't find clean-webpack-plugin or can't find webpack-dev-server
+
+```bash
+# Error displayed in terminal
+$ webpacker_1  | can't find clean-webpack-plugin
+```
+
+```bash
+# Error displayed in terminal
+$ webpacker_1  | can't find webpack-dev-server
+```
+
+#### Solution
+
+```bash
+# In terminal run the following commands
+$ docker-compose run web yarn
+```

@@ -49,10 +49,7 @@ $ webpacker_1  | Run `npm rebuild node-sass` to download the binding for your cu
 
 ```bash
 # In terminal run the following commands
-$ make shell
-$ yarn add --force node-sass
-$ exit
-$ make start
+$ docker-compose run web yarn add --force node-sass
 ```
 
 ## ERROR: Server Already Running, PID error

@@ -6,7 +6,7 @@ Update playbook to latest stable version in [nitro_theme.gemspec](https://github
 ```ruby
 # components/nitro_theme/nitro_theme.gemspec
 
-s.add_dependency "playbook_ui", "2.8.3"
+s.add_dependency "playbook_ui", "2.8.5"
 ```
 
 ## Add Playbook Kit Styles

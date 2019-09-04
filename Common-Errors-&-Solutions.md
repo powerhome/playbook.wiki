@@ -87,7 +87,7 @@ $ docker-compose run web yarn
 
 ```bash
 # Error displayed in terminal
-ERROR: Service 'web' failed to build: Error processing tar file(exit status 1): mkdir /usr/local/share/.cache/yarn/v4/npm-babel-plugin-transform-es2015-function-name-6.24.1-834c89853bc36b1af0f3a4c5dbaa94fd8eacaa8b/node_modules/babel-plugin-transform-es2015-function-name: no space left on device
+ERROR: Service 'web' failed to build: Error processing (...): no space left on device
 ```
 
 #### Solution

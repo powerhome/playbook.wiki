@@ -82,3 +82,28 @@ $ webpacker_1  | can't find webpack-dev-server
 # In terminal run the following commands
 $ docker-compose run web yarn
 ```
+
+## Error: No space left on device
+
+```bash
+# Error displayed in terminal
+ERROR: Service 'web' failed to build: Error processing tar file(exit status 1): mkdir /usr/local/share/.cache/yarn/v4/npm-babel-plugin-transform-es2015-function-name-6.24.1-834c89853bc36b1af0f3a4c5dbaa94fd8eacaa8b/node_modules/babel-plugin-transform-es2015-function-name: no space left on device
+```
+
+#### Solution
+
+```bash
+# In terminal run the following commands
+$ docker system prune
+```
+
+```bash
+WARNING! This will remove:
+        - all stopped containers
+        - all networks not used by at least one container
+        - all dangling images
+        - all dangling build cache
+Are you sure you want to continue? [y/N]
+```
+
+Type "y" and enter

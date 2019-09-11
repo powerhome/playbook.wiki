@@ -107,3 +107,18 @@ Are you sure you want to continue? [y/N]
 ```
 
 Type "y" and enter
+
+
+## ERROR: webpack-dev-server not found
+
+```bash
+# Error displayed in terminal
+$ webpack-dev-server not found
+```
+
+#### Solution
+
+```bash
+# In terminal run the following commands
+$ yarn && bundle install
+```

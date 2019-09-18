@@ -122,3 +122,23 @@ $ webpack-dev-server not found
 # In terminal run the following commands
 $ yarn && bundle install
 ```
+
+
+
+## Error Corrupted Database
+```bash
+FATAL:  database files are incompatible with server
+DETAIL:  The data directory was initialized by PostgreSQL version 11, which is not compatible with this version 10.6 (Debian 10.6-1.pgdg90+1)
+```
+
+#### Solution
+```bash
+docker-compose down —volume
+docker volume rm playbook_database
+docker-compose up —build
+```
+
+Open a new tab and run 
+```bash
+docker-compose run —rm web bin/rails db:create db:migrate
+```

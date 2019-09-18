@@ -130,7 +130,7 @@ $ yarn && bundle install
 FATAL:  database files are incompatible with server
 DETAIL:  The data directory was initialized by PostgreSQL version 11, which is not compatible with this version 10.6 (Debian 10.6-1.pgdg90+1)
 ```
-![Missing Manifest Error](https://d36przsyicg9u7.cloudfront.net/items/2J2q341J2e1s440U2t2n/Screen%20Shot%202019-09-18%20at%203.00.21%20PM.png)
+![Corrupted Database Error](https://d36przsyicg9u7.cloudfront.net/items/2r1B0T2x3f2B0j430916/Screen%20Shot%202019-09-18%20at%203.02.16%20PM.png)
 
 #### Solution
 ```bash

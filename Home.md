@@ -6,6 +6,7 @@
 
 ## Development Environment
 * [Common Errors & Solutions](https://github.com/powerhome/playbook/wiki/Common-Errors-&-Solutions)
+* [APP Configuration & Secrets](https://github.com/powerhome/playbook/wiki/APP-Configuration-&-Secrets)
 
 ## Building Playbook Kits
 * [Generating a Kit](https://github.com/powerhome/playbook/wiki/Generating-a-Kit)

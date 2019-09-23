@@ -17,7 +17,7 @@ When passing the props option through the generator, the Kit Class is generated 
 #### Defining props with type
 ```bash
 # Defining props with type
-rails generate kit "Button" --props text:string variant:array disabled:boolean
+rails generate kit "Button" --props text:string variant:enum disabled:boolean
 ```
 
 When props with type is passed through the generator, it will kickstart your Kit Class in `my_kit.rb` by providing base validation.
@@ -33,7 +33,7 @@ def text
   default_value(configured_title, "default value")
 end
 
-# Example array prop type
+# Example enum prop type
 def variant
   variant_options = %w(option1 option2)
   one_of_value(configured_variant, variant_options, "default value")

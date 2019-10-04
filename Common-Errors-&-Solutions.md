@@ -143,3 +143,23 @@ Open a new tab and run
 ```bash
 docker-compose run —rm web bin/rails db:create db:migrate
 ```
+
+
+
+## Application/ Packs responds with 404
+![Application Packs 404](https://d36przsyicg9u7.cloudfront.net/items/3K2n0D10461W0Z3U2U41/Screen%20Shot%202019-10-04%20at%2011.46.55%20AM.png?X-CloudApp-Visitor-Id=3179107)
+
+If you already tried removing your node modules, clearing cache, and reinstalling
+```
+rm -rf node_modules && yarn cache clean
+```
+ You most likely have a Web-Pack server running that didn't close.
+
+#### Solution
+Kill your PIDs runnning on port:3035 
+
+```bash
+lsof -wni tcp:3035
+kill -9 [PID Number without brackets]
+```
+

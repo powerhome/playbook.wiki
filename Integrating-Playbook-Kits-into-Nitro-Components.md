@@ -1,7 +1,8 @@
 # Playbook Integration Guide
 
 ## Update Playbook Version
-> Note: Playbook should only be added to Nitro through NitroTheme. This way we will only have to update the version in 1 place.
+> Note: Playbook should only be added to Nitro through NitroTheme. This way we will only have to update the version in one place.
+
 Update playbook to latest stable version in [nitro_theme.gemspec](https://github.com/powerhome/nitro-web/blob/master/components/nitro_theme/nitro_theme.gemspec)
 
 ```ruby

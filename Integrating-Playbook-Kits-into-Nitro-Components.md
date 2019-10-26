@@ -1,6 +1,7 @@
 # Playbook Integration Guide
 
 ## Update Playbook Version
+> Note: Playbook should only be added to Nitro through NitroTheme. This way we will only have to update the version in 1 place.
 Update playbook to latest stable version in [nitro_theme.gemspec](https://github.com/powerhome/nitro-web/blob/master/components/nitro_theme/nitro_theme.gemspec)
 
 ```ruby
@@ -10,17 +11,12 @@ s.add_dependency "playbook_ui", "2.9.5"
 ```
 
 ## Add Playbook Kit Styles
-Check to be sure the styles for the needed Playbook kits are imported into NitroTheme [application.scss](https://github.com/powerhome/nitro-web/blob/master/components/nitro_theme/app/assets/stylesheets/nitro_theme/application.scss)
+Check to be sure the styles for Playbook kits are imported into NitroTheme [application.scss](https://github.com/powerhome/nitro-web/blob/master/components/nitro_theme/app/assets/stylesheets/nitro_theme/application.scss)
 
 ```scss
 /* components/nitro_theme/app/assets/stylesheets/nitro_theme/application.scss */
 
-@import "tokens/spacing";
-@import "pb_caption/caption";
-@import "pb_vertical_nav/vertical_nav";
-@import "pb_card/card";
-@import "pb_button/button";
-@import "pb_dashboard_value/dashboard_value";
+@import "playbook";
 ```
 
 ## Bundle All Nitro Components

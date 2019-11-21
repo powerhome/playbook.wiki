@@ -23,10 +23,7 @@ Open terminal, and scroll up. Do you see a lot of SCSS errors referring to `node
 
 ```bash
 # In terminal run the following commands
-$ make shell
-$ yarn add --force node-sass
-$ exit
-$ make start
+$ docker-compose run web npm rebuild node-sass
 ```
 
 
@@ -49,7 +46,7 @@ $ webpacker_1  | Run `npm rebuild node-sass` to download the binding for your cu
 
 ```bash
 # In terminal run the following commands
-$ docker-compose run web yarn add --force node-sass
+$ docker-compose run web npm rebuild node-sass
 ```
 
 ## ERROR: Server Already Running, PID error

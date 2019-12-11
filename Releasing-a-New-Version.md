@@ -15,7 +15,12 @@ Playbook will adhere as closely as possible to the [Semantic Versioning Guidline
 
 **It is important that the contributor responsible for creating the release gathers information from `CHANGELOG.md` in order to determine the type of release to be made: `minor`, `major`, `patch`, `pre` or `rc`**
 
-##### TODO: Add screenshot here
+- [`major`](https://semver.org/#spec-item-8) **2**.0.0 - ***Non-backwards compatible** updates to kits, major architectural changes or redesigns
+- [`minor`](https://semver.org/#spec-item-7) 1.**1**.0 - New kits, updates to kit props, display or logic that are ***backwards compatible**
+- [`patch`](https://semver.org/#spec-item-6) 2.0.**1** - **backwards compatible** bug fixes
+- [`pre` || `rc`](https://semver.org/#spec-item-9) - Pre-release versions not for production used for testing functionality
+
+![](https://d2y84jyh761mlc.cloudfront.net/items/233u2D23220W2W0W0k2s/Screen%20Shot%202019-12-11%20at%202.28.13%20PM.png)
 
 After you have made your selection, please commit your changes and create a PR to merge to master.
 

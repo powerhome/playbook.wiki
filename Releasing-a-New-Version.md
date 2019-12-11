@@ -9,7 +9,15 @@ make shell
 rake app:pb_release:version
 ```
 
-Provide the version you would like. After you have run this commit your changes and create a PR to merge to master.
+### Determining the version
+
+Playbook will adhere as closely as possible to the [Semantic Versioning Guidlines](https://semver.org/#semantic-versioning-specification-semver) when creating new release versions. 
+
+**It is important that the contributor responsible for creating the release to ensure they gather information from `CHANGELOG.md` in order to determine the type of release to be made: `minor`, `major`, `patch`, `pre` or `rc`**
+
+##### TODO: Add screenshot here
+
+After you have made your selection, please commit your changes and create a PR to merge to master.
 
 ---
 

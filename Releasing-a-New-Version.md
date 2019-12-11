@@ -13,7 +13,7 @@ rake app:pb_release:version
 
 Playbook will adhere as closely as possible to the [Semantic Versioning Guidlines](https://semver.org/#semantic-versioning-specification-semver) when creating new release versions. 
 
-**It is important that the contributor responsible for creating the release to ensure they gather information from `CHANGELOG.md` in order to determine the type of release to be made: `minor`, `major`, `patch`, `pre` or `rc`**
+**It is important that the contributor responsible for creating the release gathers information from `CHANGELOG.md` in order to determine the type of release to be made: `minor`, `major`, `patch`, `pre` or `rc`**
 
 ##### TODO: Add screenshot here
 

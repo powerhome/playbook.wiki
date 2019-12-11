@@ -23,6 +23,13 @@ After you have made your selection, please commit your changes and create a PR t
 
 ## Releasing New Version
 
+### Pre-requisites
+
+1. You must be a NPM contributor for [playbook-ui](https://rubygems.org/gems/playbook_ui)
+1. You must be a Ruby Gems contributor for [playbook_ui](https://rubygems.org/gems/playbook_ui)
+
+### Pushing the Release
+
 Before running this confirm you are on `master`, that you have increased the version, and your version PR has been merged to `master`. Once your PR is merged, checkout the `master` branch and pull in your changes. Next, run the following:
 
 ```rb

@@ -56,5 +56,5 @@ After this is complete be sure and add a more detailed description of the releas
 ---
 
 ## Post-Release
-Once the release is published the release team will setup the next milestone and point the base branch to the next release branch. This will insure all new PR’s are pointed to the correct release, and allow for easy tagging to the [release milestones]([Milestones - powerhome/playbook · GitHub](https://github.com/powerhome/playbook/milestones)).
+Once the release is published the release team will setup the next milestone and point the base branch to the next release branch. This will insure all new PR’s are pointed to the correct release, and allow for easy tagging to the [release milestones](https://github.com/powerhome/playbook/milestones).
 

@@ -44,7 +44,7 @@ After you have made your selection, please commit your changes and create a PR t
 ### Pushing the Release
 The release team will be responsible for finalizing the changelog and determining if the release is major, minor, or a patch. Once the release branch has been merged to  `master` the release can be generated.
 
-Before running this confirm you are on `master`, that you have increased the version, and your version PR has been merged to `master`. *Make sure the "Unreleased" section is renamed to the correct version in the changelog*. Once your PR is merged, checkout the `master` branch and pull in your changes. Next, run the following:
+Before running this confirm you are on `master`, that you have increased the version, and your version PR has been merged to `master`. **Make sure the "Unreleased" section is renamed to the correct version in the changelog**. Once your PR is merged, checkout the `master` branch and pull in your changes. Next, run the following:
 
 ```rb
 make shell

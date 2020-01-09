@@ -13,8 +13,7 @@ The releases are handled by these people: @jasoncypret @thestephenmarshall @jasp
 ## Update Playbook's Version
 
 ```rb
-make shell
-rake app:pb_release:version
+bin/rake app:pb_release:version
 ```
 
 ![](https://d2y84jyh761mlc.cloudfront.net/items/233u2D23220W2W0W0k2s/Screen%20Shot%202019-12-11%20at%202.28.13%20PM.png)

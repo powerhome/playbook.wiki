@@ -45,9 +45,14 @@ The release team will be responsible for finalizing the changelog and determinin
 
 Before running this confirm you are on `master`, that you have increased the version, and your version PR has been merged to `master`. **Make sure the "Unreleased" section is renamed to the correct version in the changelog**. Once your PR is merged, checkout the `master` branch and pull in your changes. Next, run the following:
 
+*Note:* you may have to run this command before
+
 ```rb
 make shell
-rake app:pb_release:push
+```
+
+```rb
+bin/rails app:pb_release:push
 ```
 
 After this is complete be sure and add a more detailed description of the release https://github.com/powerhome/playbook/releases as well as the changelog.

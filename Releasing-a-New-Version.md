@@ -51,6 +51,8 @@ Before running this confirm you are on `master`, that you have increased the ver
 make shell
 ```
 
+And then run:
+
 ```rb
 bin/rails app:pb_release:push
 ```

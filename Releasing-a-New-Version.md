@@ -65,6 +65,10 @@ After this is complete be sure and add a more detailed description of the releas
 *  Create a branch in Nitro and update the Version of Playbook.
 *  Submit a PR for that branch. 
 *  When that goes green, add the Milano tag for testing purposes. 
+*  Create a new branch for Playbook
+*  Go to the branch settings and point all PRs to that new release branch you made
+*  Update the branch protection rules for the new branch you made
+
 
 Once the release is published the release team will setup the next milestone and point the base branch to the next release branch. This will insure all new PR’s are pointed to the correct release, and allow for easy tagging to the [release milestones](https://github.com/powerhome/playbook/milestones).
 

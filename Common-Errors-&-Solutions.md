@@ -17,6 +17,14 @@ Make sure to wait for your terminal to display `Compiled Successfully` as the la
 
 
 #### Solution #2
+If you are waiting for `Compiled Successfully`, but instead see:
+```bash
+webpacker_1  | bash: line 1:     9 Killed                  ./bin/webpack-dev-server
+playbook_webpacker_1 exited with code 137
+```
+You may need to [increase your docker memory allocation](https://github.com/benweet/stackedit/issues/1177) from the default.  Suggested is to increase to 6GB.
+
+#### Solution #3
 If you did wait for terminal to display `Compiled Successfully`, but still see the error in your browser...
 
 Open terminal, and scroll up. Do you see a lot of SCSS errors referring to `node-sass` requiring a rebuild or Node Sass could not find a binding?
@@ -25,7 +33,6 @@ Open terminal, and scroll up. Do you see a lot of SCSS errors referring to `node
 # In terminal run the following commands
 $ docker-compose run web npm rebuild node-sass
 ```
-
 
 ## ERROR: Rebuild Node-Sass error
 

@@ -20,7 +20,7 @@ Should have updated
 ```
 make install
 git add .
-git commit -m "vX.XX.X"
+git commit -m "vx.xx.x"
 git push 
 ```
 10. Go to Github and create a New PR to Merge the release into the Master branch and Title it with the version Number `x.x.x`

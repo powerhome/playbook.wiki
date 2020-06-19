@@ -18,7 +18,7 @@ Should have updated
 8. In the Playbook directory also update the  `version.rb`  file to the latest release version.
 9. Once all 3 files are updated run 
 ```
-yarn && bundle
+make install
 git add .
 git commit -m "bumped version/ready to release"
 git push 

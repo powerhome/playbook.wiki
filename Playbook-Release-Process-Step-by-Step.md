@@ -32,6 +32,12 @@ git pull
 ```
 13. Build the playbook gem 
 `gem build playbook_ui.gemspec`
+
+---
+Before Publishing to NPM or Ruby Gems, test the page locally. 
+Verify that the All rails page and the All react page of playbook are both working as intented, error-free.
+---
+
 14. Push the gem to Ruby Gems (be sure you are logged in to rubygems)
 Replace `x.x.x` with the version number you are releasing
 `gem push playbook_ui-x.x.x.gem`
@@ -57,6 +63,9 @@ git push
 23. Go to Github and change the default branch to be the new branch you just created
 24. Manually remove the old version branch
 25. Message the Advocates Room and Dev Discuss With a link to the release that points to the changelog
+
+
+
 
 
 

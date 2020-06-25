@@ -36,7 +36,6 @@ These lines give your component access to use Playbook Helpers such as `pb_rails
 # components/YOUR_COMPONENT_NAME/app/controllers/application_controller.rb
 
 helper Playbook::PbKitHelper
-append_view_path Playbook::Engine.root + "app/pb_kits/playbook"
 ```
 
 

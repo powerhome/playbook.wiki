@@ -17,7 +17,7 @@ When passing the props option through the generator, the Kit Class is generated 
 #### Defining props with type
 ```bash
 # Defining props with type
-rails generate kit "Button" --props text:string variant:enum disabled:boolean
+rails generate kit "Button" --props text:string variant:enum disabled:boolean other:object
 ```
 
 When props with type is passed through the generator, it will kickstart your Kit Class in `my_kit.rb` by providing base validation.
@@ -72,5 +72,6 @@ The kit generator creates all the files and imports a base kit needs.
 * Kit React Example Usage at `app/pb_kits/playbook/pb_my_kit/docs/_my_kit_default.jsx`
 * Kit React Examples index at `app/pb_kits/playbook/pb_my_kit/docs/index.js`
 * Kit React Pack file at `app/pb_kits/playbook/packs/pb_my_kit.js`
+* Kit added to Index for React Files at `app/pb_kits/playbook/index.js`
 * Imported into main kit js at `app/pb_kits/playbook/packs/kits.js`
 * Imported examples into examples js at `app/pb_kits/playbook/packs/examples.js`

@@ -8,7 +8,7 @@ docker-compose run web bin/rails generate kit "Button"
 ## Options
 ```bash
 # Defining props
-rails generate kit "Button" --props text variant disabled
+docker-compose run web bin/rails generate kit "Button" --props text variant disabled
 ```
 When passing the props option through the generator, the Kit Class is generated will all props ready to use in Rails HTML Partial. 
 
@@ -17,7 +17,7 @@ When passing the props option through the generator, the Kit Class is generated 
 #### Defining props with type
 ```bash
 # Defining props with type
-rails generate kit "Button" --props text:string variant:enum disabled:boolean other:object
+docker-compose run web bin/rails generate kit "Button" --props text:string variant:enum disabled:boolean other:object
 ```
 
 When props with type is passed through the generator, it will kickstart your Kit Class in `my_kit.rb` by providing base validation.

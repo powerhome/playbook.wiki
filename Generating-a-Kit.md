@@ -2,7 +2,7 @@ In playbook, there is a kit generator.
 
 # Usage
 ```bash
-rails generate kit "Button"
+docker-compose run web bin/rails generate kit "Button"
 ```
 
 ## Options

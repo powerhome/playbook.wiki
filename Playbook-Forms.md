@@ -1,9 +1,9 @@
 ## Step 1
-* New form methods defined in form_builder folder
+* Form methods defined in form_builder folder
 * file naming convention `user_defined_field.rb`, module name `UserDefinedField`, method `user_defined(name, **options, props: {})`
-* `**options` collects all other key value pairs passed to method and collects them in an `options: {}` hash
 * new methods accept several arguments, including a name symbol, options hash, and props hash which can be passed onto playbook input kit
-* Inheritance structure can be found in existing examples
+* `**options` collects all other key value pairs passed to method and collects them in an `options: {}` hash
+* Inheritance structure applied in existing methods
 
 ### disclaim
 * -> can't inherit without conventional naming: form methods inherit a super method which returns an html input tag with attributes parsed from the options hash

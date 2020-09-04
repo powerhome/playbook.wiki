@@ -41,9 +41,20 @@ After you have made your selection, please commit your changes and create a PR t
 2. You must be a Ruby Gems contributor for [playbook_ui](https://rubygems.org/gems/playbook_ui)
 
 ### Pushing the Release
+
+
 The release team will be responsible for finalizing the changelog and determining if the release is major, minor, or a patch. Once the release branch has been merged to  `master` the release can be generated.
 
-Before running this confirm you are on `master`, that you have increased the version, and your version PR has been merged to `master`. **Make sure the "Unreleased" section is renamed to the correct version in the changelog**. Once your PR is merged, checkout the `master` branch and pull in your changes. Next, run the following:
+Before running this confirm you are on `master`, that you have increased the version, and your version PR has been merged to `master`. **Make sure the "Unreleased" section is renamed to the correct version in the changelog**. Once your PR is merged, checkout the `master` branch and pull in your changes. 
+
+## Using the Changelog Generator
+Next, run the changelog generator to generate the changelog. 
+Docs for the library are here: https://github.com/github-changelog-generator/github-changelog-generator
+
+These commands are still up for discussion as far as how to run them and the exact flags still need fleshing out before we solidify them for documentation:
+`bin/bundle exec github_changelog_generator` For now.. that will get you running. Alternatively you can add the --since-tag 6.0.1 to limit your changes. (This is now added in the config file of Playbook, but will need to be added to our script to be updated automatically) Finally, you can add a github token and flag it with --token XXXXXXXXXyour-40-character-token-hereXXXXXXXXXXX to get past any rate limit issues. Click me to be redirected and generate said token please.
+
+Next, run the following:
 
 *Note:* you may have to run this command before
 

@@ -54,6 +54,8 @@ Docs for the library are here: https://github.com/github-changelog-generator/git
 These commands are still up for discussion as far as how to run them and the exact flags still need fleshing out before we solidify them for documentation:
 `bin/bundle exec github_changelog_generator` For now.. that will get you running. Alternatively you can add the --since-tag 6.0.1 to limit your changes. (This is now added in the config file of Playbook, but will need to be added to our script to be updated automatically) Finally, you can add a github token and flag it with --token XXXXXXXXXyour-40-character-token-hereXXXXXXXXXXX to get past any rate limit issues. Click me to be redirected and generate said token please.
 
+Generate token: [Click me to be redirected and generate said token please.](https://github.com/settings/tokens/new?description=GitHub%20Changelog%20Generator%20token)
+
 Next, run the following:
 
 *Note:* you may have to run this command before

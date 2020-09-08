@@ -18,4 +18,4 @@ Use this when adding a new kit to Playbook
 Use this label when you have removed or plan to remove kits or props. These are usually NOT backward compatible.
 
 ### Breaking
-When your update is NOT backward compatible.
+This label indicates that a breaking change was introduced. Use this when your update is NOT backward compatible.

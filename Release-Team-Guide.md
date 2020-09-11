@@ -60,6 +60,6 @@ bin/rails app:pb_release:push
 `git checkout -b vx.x.x` We assume it will be a minor version.
 22. `git push` your branch
 23. Go to [Github Playbook Branch Settings](https://github.com/powerhome/playbook/settings/branches) and change the default branch to be the new branch you just created
-24. Manually remove the old version branch (if no PR’s are pointed to it)
+24. Manually remove the old version branch (if no PRs are pointed to it)
 25. Setup the a new [release milestone](https://github.com/powerhome/playbook/milestones). We should have several to created so we can plan out future PR’s
 26. Message the Advocates Room and Dev Discuss With a link to the release that points to the changelog

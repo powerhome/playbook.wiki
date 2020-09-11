@@ -1,0 +1,65 @@
+# Getting Started
+
+1. You must be a NPM contributor for [playbook-ui](https://rubygems.org/gems/playbook_ui)
+2. You must be a Ruby Gems contributor for [playbook_ui](https://rubygems.org/gems/playbook_ui)
+3. You need a token for the Changelog: [Click me to be redirected and generate said token please.](https://github.com/settings/tokens/new?description=GitHub%20Changelog%20Generator%20token)
+
+If you are not an owner of the [`playbook_ui` gem](https://rubygems.org/gems/playbook_ui) and [`playbook-ui` package](https://www.npmjs.com/package/playbook-ui), then first ask a member of the UX to add you. You must have/create a free rubygems.org and npmjs.com account first.
+
+---
+
+### Release Manager’s Responsibility
+If it is your week to release it will be **your responsibility** to **communicate with all PR authors**, and orchestrate testing throughout the week. Also merging into the release branch is up to you. So if someone else approves a PR they will not merge it. It will be **up to you to merge it when you are ready**. If a PR is missing labels or things from the checklist you **will be the one to communicate** that. 
+
+### Managing Milestones & Large Updates
+A lot goes into making a release. So set yourself up for success. We have a strict cap for the release which is no more than **15 PR’s**. Use your best judgment. If several of those PR’s are larger perhaps it’s **best to cap it earlier**. If a PR updates many kits or updates many system files, consider making a stand-alone release for it and milestone that reflects the theme. If you notice you are going to encounter a large release **get support**. Your teammates **can help you approve PR’s** and provide any additional support needed. All you need to do is ask. **Merge as early as possible** to avoid last-minute work on Thursday.
+
+### Testing & Lables
+You should make sure the PR is visually tested as well as code review. Use Milano to manage this. We have 20 environments available, but the best way to check if something is available is through [the Milano interface](https://milano.powerapp.cloud/repositories/powerhome/playbook). Make sure the labels are correct. PR authors might select the wrong label or misunderstand its usage. If you make a label change do let the author know.
+
+### Breaking Changes
+Breaking changes are the things that cause the most problems & errors with the release. First, if you are unsure about whether a PR is breaking reach out to your teammates. Any deletion or rename of a prop is a breaking change unless it’s made backward compatible. Changes to prop types are also breaking. Changes to enum values can also be breaking depending on the use cases. If a PR includes a breaking change we need to treat it will considerable scrutiny. If possible help make the PR backward compatible and add comments about depreciation. The most ideal path is to first make changes backward compatible and flag for depreciation. We can then plan a future sprint to deprecate as well as handle any updates that need to be made in our sister apps. 
+
+### Nitro & CI
+For CI related problems please make sure you update the spreadsheet so we can keep track of delays for Playbook in Nitro.
+
+---
+
+# Playbook Release Process Step by Step
+
+1. Merge all PR’s targets to the milestone for this week’s release.
+2. Open terminal & go to your Playbook repo, git checkout to the release branch.
+3. Check if you need to merge the release from `master` or need to pull down anything new.
+4. Once that is all set and done run these commands in your terminal
+```rb
+bin/rails app:pb_release:version
+```
+![](https://d2y84jyh761mlc.cloudfront.net/items/233u2D23220W2W0W0k2s/Screen%20Shot%202019-12-11%20at%202.28.13%20PM.png)
+5. You will be prompted to update playbook enter `y`  in your terminal 
+6. You will then be prompted to enter the version number that you are updating too. Enter your version number `x.x.x` in the terminal
+7. Your `package.json`, and `gemfile.lock` files should have updated.
+8. In the Playbook directory also update the  `version.rb`  file to the latest release version.
+9. Next, run the [changelog generator](https://github.com/github-changelog-generator/github-changelog-generator) to generate the changelog. 
+```rb
+bin/bundle exec github_changelog_generator --since-tag X.X.X
+``` 
+You will likely need to manually edit the changelog as this process is being improved.
+10. Test it. Before Publishing to NPM or Ruby Gems, test the page locally. 
+Verify that the All rails page and the All react page of playbook are both working as intended, error-free. You can skip this if you’ve tested in Milano
+11. Once tested push up your changes
+12. Create a new PR with the version number `x.x.x`  pointed at master
+13. Squash & merge the release into the `master` branch
+14. In your Terminal go to the `master` branch on Playbook and `git pull`  to get the latest
+15. Push the new release
+```rb
+bin/rails app:pb_release:push
+```
+19. Go to Github and draft a new release X.X.X and Link the Changelog in the description
+20. Publish the release
+21. Setup **next release** in your terminal
+`git checkout -b vx.x.x` We assume it will be a minor version.
+22. `git push` your branch
+23. Go to [Github Playbook Branch Settings](https://github.com/powerhome/playbook/settings/branches) and change the default branch to be the new branch you just created
+24. Manually remove the old version branch (if no PR’s are pointed to it)
+25. Setup the a new [release milestone](https://github.com/powerhome/playbook/milestones). We should have several to created so we can plan out future PR’s
+26. Message the Advocates Room and Dev Discuss With a link to the release that points to the changelog

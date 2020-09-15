@@ -16,7 +16,7 @@ When submitting a PR you should select a release you would like to target. This 
 If you want to get notified about releases you can subscribe to this project to get notified when a new release Tag is created. You can also subscribe on [RubyGems.org](https://rubygems.org/gems/playbook_ui) or [npm](https://www.npmjs.com/package/playbook-ui).
 
 ### Testing your kits in your app
-You have a couple of options available to you if you want to test a kit. You can try to symlink to your local or change your `package.json` & `Gemfile` paths to point to a path on your local machine. Depending on your environment setup this might not work. The best way to test is to request an alpha version be created for you from your branch. Reach out to the release team on your PR to set this up.
+You have a couple of options available to you if you want to test a kit. You can try to symlink to your local or change your `package.json` & `Gemfile` paths to point to a path on your local machine. Depending on your environment setup this might not work. The best way to test is to request an alpha version to be created for you from your branch. Reach out to the release team on your PR to set this up. For more information [see this page](https://github.com/powerhome/playbook/wiki/Testing-Playbook-Locally).
 
 ### Release branches
 We create a release branch for every release in Playbook. You will notice the base will be automatically set to the next release branch. Merging to master is disabled. Master represents the latest published version pf Playbook. Also, `master` gets automatically deployed to http://playbook.powerapp.cloud.

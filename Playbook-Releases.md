@@ -1,5 +1,3 @@
-# Release Details
-
 ### Overview
 Playbook releases operate on a weekly release schedule. We will cut a new release every Thursday. If we do not have enough to make an impactful release, we may defer until we have a more substantial version. We may also skip a release during a holiday week. We will cut any critical patches as needed.
 

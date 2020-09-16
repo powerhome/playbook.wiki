@@ -56,13 +56,13 @@ Verify that the All rails page and the All react page of playbook are both worki
 ```rb
 bin/rails app:pb_release:push
 ```
-19. Go to Github and draft a new release X.X.X and Link the Changelog in the description
-20. Publish the release
-21. Setup **next release** in your terminal
+16. Go to Github and draft a new release X.X.X and Link the Changelog in the description
+17. Publish the release
+18. Setup **next release** in your terminal
 `git checkout -b vx.x.x` We assume it will be a minor version.
 
-22. `git push` your branch
-23. Go to [Github Playbook Branch Settings](https://github.com/powerhome/playbook/settings/branches) and change the default branch to be the new branch you just created
-24. Manually remove the old version branch (if no PRs are pointed to it)
-25. Setup the a new [release milestone](https://github.com/powerhome/playbook/milestones). We should have several to created so we can plan out future PRs
-26. Message the Advocates Room and Dev Discuss With a link to the release that points to the changelog
+19. `git push` your branch
+20. Go to [Github Playbook Branch Settings](https://github.com/powerhome/playbook/settings/branches) and change the default branch to be the new branch you just created
+21. Manually remove the old version branch (if no PRs are pointed to it)
+22. Setup the a new [release milestone](https://github.com/powerhome/playbook/milestones). We should have several to created so we can plan out future PRs
+23. Message the Advocates Room and Dev Discuss With a link to the release that points to the changelog

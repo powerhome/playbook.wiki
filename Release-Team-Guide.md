@@ -35,6 +35,7 @@ For CI related problems please make sure you update the spreadsheet so we can ke
 bin/rails app:pb_release:version
 ```
 ![](https://d2y84jyh761mlc.cloudfront.net/items/233u2D23220W2W0W0k2s/Screen%20Shot%202019-12-11%20at%202.28.13%20PM.png)
+
 5. You will be prompted to update playbook enter `y`  in your terminal
 6. You will then be prompted to enter the version number that you are updating too. Enter your version number `x.x.x` in the terminal.
 7. Your `package.json`, and `gemfile.lock` files should have updated.

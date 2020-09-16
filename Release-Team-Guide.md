@@ -43,8 +43,9 @@ bin/rails app:pb_release:version
 9. Next, run the [changelog generator](https://github.com/github-changelog-generator/github-changelog-generator) to generate the changelog. 
 ```rb
 bin/bundle exec github_changelog_generator --since-tag X.X.X
-``` 
+```
 You will likely need to manually edit the changelog as this process is being improved.
+
 10. Test it. Before Publishing to NPM or Ruby Gems, test the page locally. 
 Verify that the All rails page and the All react page of playbook are both working as intended, error-free. You can skip this if you’ve tested in Milano
 11. Once tested push up your changes
@@ -59,6 +60,7 @@ bin/rails app:pb_release:push
 20. Publish the release
 21. Setup **next release** in your terminal
 `git checkout -b vx.x.x` We assume it will be a minor version.
+
 22. `git push` your branch
 23. Go to [Github Playbook Branch Settings](https://github.com/powerhome/playbook/settings/branches) and change the default branch to be the new branch you just created
 24. Manually remove the old version branch (if no PRs are pointed to it)

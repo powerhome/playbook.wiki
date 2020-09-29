@@ -5,7 +5,7 @@ Playbook releases operate on a weekly release schedule. We will cut a new releas
 The releases are handled by these people: @jasoncypret @thestephenmarshall @jasperfurniss @kre8sions @bh247484 & @coleerikson. The responsibility will rotate each week.
 
 ### Release Size Cap
-We have a general release cap at 20 PR’s so the release team can more easily publish a good, well-tested release for everyone. If the release already at capacity someone from the release team may contact you about tagging for a future release. If your PR spans many kits and files the release team may decide to release your PR stand alone. Again this is to keep the quality of the release at a high standard.
+We have a general release cap at 15 PR’s so the release team can more easily publish a good, well-tested release for everyone. If the release already at capacity someone from the release team may contact you about tagging for a future release. If your PR spans many kits and files the release team may decide to release your PR stand alone. Again this is to keep the quality of the release at a high standard.
 
 ### Targeting a Release
 When submitting a PR you should select a release you would like to target. This will let the release team know your intent. If it can’t be included in that release you will be contacted with a new target release.

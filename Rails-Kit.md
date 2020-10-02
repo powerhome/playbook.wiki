@@ -78,7 +78,7 @@ A block kit can accept any html content, as well as regular props.
 
 A good example of a block kit, is the Body kit. 
 
-We want the user to be able to define any content they would like within the card, like so:
+We want the user to be able to define any inner content they would like within Body, like so:
 
 ```erb
 <%= pb_rails("body") do %>
@@ -88,7 +88,7 @@ We want the user to be able to define any content they would like within the car
 <% end %>
 ```
 
-And in the body kit html, we can call the yielded content with `<%= capture(&object.children) %>`
+And in the Body kit html, we conditionally call the yielded block with `capture(&object.children)` if a block has been passed.
 
 ```erb
 <%= content_tag(object.tag,

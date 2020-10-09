@@ -24,7 +24,7 @@ Check to be sure the styles for Playbook kits are imported into NitroTheme [appl
 Bundle all nitro components so the change in Nitro Theme is recognized
 
 ```bash
-bundle && ./install.sh && bin/nitrocommander bundle install
+bundle && ./bin/cobra exec --ruby 'bundle'
 ```
 
 ## Add Playbook Helpers to Nitro Component

@@ -2,13 +2,16 @@
 
 Releasing an alpha version of Playbook is just like a normal release, we're just manually changing some values with specific naming conventions.
 
-**You will need**
+## **You will need**
 * An account on https://rubygems.org/ with access to our gems repo. Jason Cypret can give you access.
 * Also with https://www.npmjs.com/ with access that Jason can also provide.
 
-**Steps**
+# **Steps**
+These steps are in [pb_release.rake](https://github.com/powerhome/playbook/blob/v7.2.0/lib/tasks/pb_release.rake). There they are for product release. The steps below modify those steps slightly so you can cut an alpha release.
 
-**Rails Changes** - If you made changes to Ruby/Rails
+### Rails Changes
+If you made changes to Ruby/Rails
+
 * Go to the root directory of Playbook
 * Change `package.json` & `version.rb` version of playbook to an unused version #
   * package.json - `"version": "6.8.2-alpha1"`
@@ -20,19 +23,26 @@ Releasing an alpha version of Playbook is just like a normal release, we're just
   * Run `gem push playbook_ui-6.8.2.pre.alpha1.gem`, it will prompt you to login.
     * This will push that version to https://rubygems.org/ so you can access it from another project.
 
-**Javascript Changes** - If you made changes to Javascript
-* Go to the root directory of Playbook and run `docker-compose run web yarn release` in the terminal.
+### Javascript Changes
+If you made changes to Javascript
+
+* Go to the root directory of Playbook
+* Run `docker-compose run web yarn release` in the terminal. (Generates distribution files)
 * Then run `rm dist/playbook-rails.css && mv dist/playbook-react.css dist/playbook.css` (remove rails CSS and move the react CSS)
 * `npm pack` (Pack up everything for the package.)
-* And run `npm publish playbook-ui-#{version}.tgz` but change version. (ie `playbook-ui-7.1.0-alpha1`) which publishes to NPM.
+* And run `npm publish playbook-ui-#{version}.tgz` but change version. (ie `playbook-ui-7.1.0-alpha1` - which publishes to NPM)
 * Then clean up with `rm -rf playbook-ui-*.tgz`
 
-**Using the Alpha in Nitro**
+### Using the Alpha in Nitro
 * Within Nitro `components > nitro_theme` change `package.json` and `nitro_theme.gemspec` to use your versions you just created.
 * Then run the `./install.sh` in your terminal from the root directory of Nitro
   * This installs dependencies.
 * Then run `./bin/cobra exec --ruby 'bundle'`
   * Installs dependencies in sub-components.
 
-Congrats! 🎉
+### Congrats! 🎉
 Your local Nitro repo should be running the alpha version of your Playbook changes.
+
+### Resources
+* NPM Versions - https://www.npmjs.com/package/playbook-ui
+* RubyGems Versions - https://rubygems.org/gems/playbook_ui/versions/

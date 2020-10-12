@@ -10,7 +10,7 @@ Releasing an alpha version of Playbook is just like a normal release, we're just
 These steps are in [pb_release.rake](https://github.com/powerhome/playbook/blob/v7.2.0/lib/tasks/pb_release.rake). There they are for product release. The steps below modify those steps slightly so you can cut an alpha release.
 
 ### Rails Changes
-If you made changes to Ruby/Rails
+- - - If you made changes to Ruby/Rails - - -
 
 * Go to the root directory of Playbook
 * Change `package.json` & `version.rb` version of playbook to an unused version #
@@ -24,7 +24,7 @@ If you made changes to Ruby/Rails
     * This will push that version to https://rubygems.org/ so you can access it from another project.
 
 ### Javascript Changes
-If you made changes to Javascript
+- - - If you made changes to Javascript - - -
 
 * Go to the root directory of Playbook
 * Run `docker-compose run web yarn release` in the terminal. (Generates distribution files)

@@ -1,0 +1,38 @@
+"Cutting an Alpha" is the process of creating an alpha release of Playbook so you can test changes in another project. Most likely, you would test an alpha in Nitro.
+
+Releasing an alpha version of Playbook is just like a normal release, we're just manually changing some values with specific naming conventions.
+
+**You will need**
+* An account on https://rubygems.org/ with access to our gems repo. Jason Cypret can give you access.
+* Also with https://www.npmjs.com/ with access that Jason can also provide.
+
+**Steps**
+
+**Rails Changes** - If you made changes to Ruby/Rails
+* Go to the root directory of Playbook
+* Change `package.json` & `version.rb` version of playbook to an unused version #
+  * package.json - `"version": "6.8.2-alpha1"`
+  * version.rb - `VERSION = "6.8.2.pre.alpha1"`
+
+* Then go to `pb_release.rake`, here we'll copy some commands and run them in the terminal.
+  * Run `gem build playbook_ui.gemspec` in your terminal. This will create a gem file in your root.
+    * Copy that filename, it should look something like this `playbook_ui-6.8.2.pre.alpha1.gem`
+  * Run `gem push playbook_ui-6.8.2.pre.alpha1.gem`, it will prompt you to login.
+    * This will push that version to https://rubygems.org/ so you can access it from another project.
+
+**Javascript Changes** - If you made changes to Javascript
+* Go to the root directory of Playbook and run `docker-compose run web yarn release` in the terminal.
+* Then run `rm dist/playbook-rails.css && mv dist/playbook-react.css dist/playbook.css` (remove rails CSS and move the react CSS)
+* `npm pack` (Pack up everything for the package.)
+* And run `npm publish playbook-ui-#{version}.tgz` but change version. (ie `playbook-ui-7.1.0-alpha1`) which publishes to NPM.
+* Then clean up with `rm -rf playbook-ui-*.tgz`
+
+**Using the Alpha in Nitro**
+* Within Nitro `components > nitro_theme` change `package.json` and `nitro_theme.gemspec` to use your versions you just created.
+* Then run the `./install.sh` in your terminal from the root directory of Nitro
+  * This installs dependencies.
+* Then run `./bin/cobra exec --ruby 'bundle'`
+  * Installs dependencies in sub-components.
+
+Congrats! 🎉
+Your local Nitro repo should be running the alpha version of your Playbook changes.

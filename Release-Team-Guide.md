@@ -54,7 +54,7 @@ bin/rails app:pb_release:version
 6. You will be prompted to update playbook enter `y`  in your terminal
 7. You will then be prompted to enter the version number that you are updating too. Enter your version number `x.x.x` in the terminal.
 8. Your `package.json`, and `gemfile.lock` files should have updated.
-9. In the Playbook directory also update the  `version.rb`  file to the latest release version.
+9. In the Playbook directory also update the  `version.rb`  file to the latest release version (release script currently broken, `version.rb` update not automated).
 10. Test it. Before Publishing to NPM or Ruby Gems, test the page locally. 
 Verify that the All rails page and the All react page of playbook are both working as intended, error-free. You can skip this if you’ve tested in Milano
 11. Once tested push up your changes

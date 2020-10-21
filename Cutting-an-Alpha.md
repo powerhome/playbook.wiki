@@ -31,8 +31,8 @@ If you made changes to Javascript - - - - -
 * Then run `rm dist/playbook-rails.css && mv dist/playbook-react.css dist/playbook.css` (remove rails CSS and move the react CSS)
 * `npm pack` (Pack up everything for the package.)
 * And run `npm publish playbook-ui-#{version}.tgz --tag alpha` but change version. (ie `playbook-ui-7.1.0-alpha1` - which publishes to NPM)
+  * Using the `--tag alpha` tag prevents the alpha from becoming the new default version used when someone runs `npm install`/`yarn add playbook-ui`
 * Then clean up with `rm -rf playbook-ui-*.tgz`
-* Using the `--tag alpha` tag prevents the alpha from becoming the new default version used when someone runs `npm install`/`yarn add playbook-ui`
 
 ### Using the Alpha in Nitro
 * Within Nitro `components > nitro_theme` change `package.json` and `nitro_theme.gemspec` to use your versions you just created.

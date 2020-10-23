@@ -72,7 +72,7 @@ bin/rails app:pb_release:push
 Congrats! You just updated Playbook to the latest version! 🎉
 
 
-## Now we need to update Nitro to the latest version of Playbook
+### Update Nitro to the latest version of Playbook
 
 1. Go to the `nitro-web` repo locally. Pull the latest from the master branch.
 2. Create a new branch with the release as your branch name. ie `playbook-7.3.0`

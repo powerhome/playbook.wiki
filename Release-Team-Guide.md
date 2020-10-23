@@ -45,7 +45,7 @@ bin/rails app:changelog
 You will likely need to manually edit the changelog as this process is being improved.
 Ex. You should change the "UNRELEASED" title that the changelog generator produced in your CHANGELOG.md to match your new release number.
 
-5. Once that is all set and done run these commands in your terminal
+5. Once that is all set and done run these commands in your terminal (you're still in your release branch)
 ```rb
 bin/rails app:pb_release:version
 ```
@@ -54,14 +54,17 @@ bin/rails app:pb_release:version
 6. You will be prompted to update playbook enter `y`  in your terminal
 7. You will then be prompted to enter the version number that you are updating too. Enter your version number `x.x.x` in the terminal.
 8. Your `package.json`, and `gemfile.lock` files should have updated.
-9. In the Playbook directory also update the  `version.rb`  file to the latest release version (release script currently broken, `version.rb` update not automated).
-10. Test it. Before Publishing to NPM or Ruby Gems, test the page locally. 
-Verify that the All rails page and the All react page of playbook are both working as intended, error-free. You can skip this if you’ve tested in Milano
+9. In the Playbook directory also update the `version.rb` file to the latest release version.
+    - _Release script currently broken, `version.rb` update not automated_.
+10. Test your release branch again locally.
+    - Verify that the all rails and react pages of playbook are both working as intended, error-free.
+    - You can skip this if you’ve tested in Milano 
+
 11. Once tested push up your changes
 12. Create a new PR with the version number `x.x.x`  pointed at master
 13. Squash & merge the release into the `master` branch
 14. In your Terminal go to the `master` branch on Playbook and `git pull`  to get the latest
-15. Push the new release
+15. Push the new release. (This publishes to NPM or Ruby Gems.)
 ```rb
 bin/rails app:pb_release:push
 ```

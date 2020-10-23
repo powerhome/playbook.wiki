@@ -68,14 +68,34 @@ bin/rails app:pb_release:version
 ```rb
 bin/rails app:pb_release:push
 ```
-16. Go to Github and draft a new release X.X.X and Link the Changelog in the description
-17. Publish the release
-18. Setup **next release** in your terminal
-`git checkout -b vx.x.x` We assume it will be a minor version.
 
-19. `git push` your branch
-20. Go to [Github Playbook Branch Settings](https://github.com/powerhome/playbook/settings/branches) and change the default branch to be the new branch you just created
-21. Manually remove the old version branch (if no PRs are pointed to it)
-22. Remove the old release milestone
-23. Setup a new [release milestone](https://github.com/powerhome/playbook/milestones). We should have several to created so we can plan out future PRs
-24. Message the Advocates Room and Dev Discuss With a link to the release that points to the changelog
+Congrats! You just updated Playbook to the latest version! 🎉
+
+**Now we need to update Nitro to the latest version of Playbook.**
+
+1. Go to the `nitro-web` repo locally. Pull the latest from the master branch.
+2. Create a new branch with the release as your branch name. ie `playbook-7.3.0`
+3. Within Nitro components > nitro_theme change package.json and nitro_theme.gemspec to use the release version of Playbook.
+4. Now run these commands in the root directory `./install.sh && ./bin/cobra exec --ruby 'bundle'`
+5. Run `git diff` to verify the version changes. You should expect to see between 88-92 changed files.
+6. Now you can `add`, `commit`, and push up these changes to a remote branch.
+7. Open a PR, [reference an older PR for formatting](https://github.com/powerhome/nitro-web/pull/16997), and add the `milano` tag to create a test deployment.
+8. Wait for the PR to clear CI.
+    - If there is an issue, try merging master.
+9. Pass off the PR to Ninjas for testing
+    - Link the PR, Milano Deploy, and Runway ticket in the `Nitro UX Testing` channel in Connect.
+10. Announce in Playbook that the release is live and the PR is in Nitro testing.
+
+
+**Final clean up and setup for the next release**
+
+1. Inside of Playbook, setup a new branch off of `master`.
+    - We assume it will be a minor version. `git checkout -b vX.X.X` 
+2. `git push` your branch.
+3. Go to [Github Playbook Branch Settings](https://github.com/powerhome/playbook/settings/branches) and change the default branch to be the new branch you just created.
+4. Manually review each existing PR to confirm they are not based off of the old version.
+    - Update any PRs to the new branch.
+    - Delete the old version branch.
+5. Remove the old release milestone
+6. Setup a new [release milestone](https://github.com/powerhome/playbook/milestones). We should have several created so we can plan out future PRs.
+

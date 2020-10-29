@@ -1,6 +1,6 @@
 # Getting Started
 
-1. You must be a NPM contributor for [playbook-ui](https://rubygems.org/gems/playbook_ui)
+1. You must be an NPM contributor for [playbook-ui](https://rubygems.org/gems/playbook_ui)
 ```sh
 npm owner add username playbook-ui
 ```
@@ -51,13 +51,13 @@ bin/rails app:pb_release:version
 ```
 ![](https://d2y84jyh761mlc.cloudfront.net/items/233u2D23220W2W0W0k2s/Screen%20Shot%202019-12-11%20at%202.28.13%20PM.png)
 
-6. You will be prompted to update playbook enter `y`  in your terminal
+6. You will be prompted to update Playbook enter `y`  in your terminal
 7. You will then be prompted to enter the version number that you are updating too. Enter your version number `x.x.x` in the terminal.
 8. Your `package.json`, and `gemfile.lock` files should have updated.
 9. In the Playbook directory also update the `version.rb` file to the latest release version.
     - _Release script currently broken, `version.rb` update not automated_.
 10. Test your release branch again locally.
-    - Verify that the all rails and react pages of playbook are both working as intended, error-free.
+    - Verify that all rails and react pages of Playbook are both working as intended, error-free.
     - You can skip this if you’ve tested in Milano 
 
 11. Once tested push up your changes
@@ -76,11 +76,11 @@ Congrats! You just updated Playbook to the latest version! 🎉
 
 1. Go to the `nitro-web` repo locally. Pull the latest from the master branch.
 2. Create a new branch with the release as your branch name. ie `playbook-7.3.0`
-3. Within Nitro components > nitro_theme change package.json and nitro_theme.gemspec to use the release version of Playbook.
+3. Within Nitro components > nitro_theme change `package.json` and `nitro_theme.gemspec` to use the release version of Playbook.
 4. Now run these commands in the root directory `./install.sh && ./bin/cobra exec --ruby 'bundle'`
 5. Run `git diff` to verify the version changes. You should expect to see between 88-92 changed files.
 6. Now you can `add`, `commit`, and push up these changes to a remote branch.
-7. Open a PR, [reference an older PR for formatting](https://github.com/powerhome/nitro-web/pull/16997), and add the `milano` tag to create a test deployment.
+7. Open a PR, [reference an older PR for formatting](https://github.com/powerhome/nitro-web/pull/16997), and add the `Milano` tag to create a test deployment.
 8. Wait for the PR to clear CI.
     - If there is an issue, try merging master.
 9. Pass off the PR to Ninjas for testing
@@ -88,7 +88,7 @@ Congrats! You just updated Playbook to the latest version! 🎉
 10. Announce in Playbook that the release is live and the PR is in Nitro testing.
 
 
-### Final clean up and setup for the next release
+### Final clean up and set up for the next release
 
 1. Inside of Playbook, setup a new branch off of `master`.
     - We assume it will be a minor version. `git checkout -b vX.X.X` 

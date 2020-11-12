@@ -35,10 +35,10 @@ For CI related problems please make sure you update the spreadsheet so we can ke
 
 # Playbook Release Process Step by Step
 
-1. Merge all PR’s targets to the milestone for this week’s release.
-2. Open terminal & go to your Playbook repo, git checkout to the release branch.
-3. Check if you need to merge the release from `master` or need to pull down anything new.
-4. Next, run the [changelog generator](https://github.com/github-changelog-generator/github-changelog-generator) to generate the changelog. 
+1. Open terminal & go to your Playbook repo, git checkout to the release branch.
+2. Ensure that `master` does not contain any changes that do not exist in your current release branch.
+3. Merge all target PRs pertaining to the current release milestone into your release branch.
+5. Next, run the [changelog generator](https://github.com/github-changelog-generator/github-changelog-generator) to generate the changelog. _If you run into any issues with the generator, notify someone on UX Engineering group right away._
 ```rb
 bin/rails app:changelog
 ```

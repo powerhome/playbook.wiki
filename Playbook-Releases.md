@@ -28,3 +28,8 @@ It is important that the contributor responsible for creating the release gather
 - [`minor`](https://semver.org/#spec-item-7) 1.**1**.0 - New kits, updates to kit props, display or logic that are ***backwards compatible**
 - [`patch`](https://semver.org/#spec-item-6) 2.0.**1** - **backwards compatible** bug fixes
 - [`pre`](https://semver.org/#spec-item-9) - Pre-release versions not for production used for testing functionality
+
+
+***
+
+For more information about "how" to create a Playbook release, see the [Playbook Release Process Step by Step](https://github.com/powerhome/playbook/wiki/Release-Team-Guide#playbook-release-process-step-by-step) guide.

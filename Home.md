@@ -18,6 +18,9 @@
 * [Understanding Rails Kit HTML Wrapper](https://github.com/powerhome/playbook/wiki/Understanding-Rails-Kit-HTML-Wrapper)
 * [Kit Stylesheet](https://github.com/powerhome/playbook/wiki/Kit-Stylesheet)
 
+## Samples Pages
+* [Samples Pages & How to Create Them](https://github.com/powerhome/playbook/wiki/Sample-Pages-&-How-to-Create-Them)
+
 ## Sketch & Abstract
 * [Removing old libraries from abstract](https://github.com/powerhome/playbook/wiki/Removing-old-libraries-from-Abstract)
 

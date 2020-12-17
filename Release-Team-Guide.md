@@ -35,17 +35,21 @@ For CI related problems please make sure you update the spreadsheet so we can ke
 
 # Playbook Release Process Step by Step
 
-1. Open terminal & go to your Playbook repo, git checkout to the release branch.
-2. Ensure that `master` does not contain any changes that do not exist in your current release branch.
-3. Merge all target PRs pertaining to the current release milestone into your release branch.
-5. Next, run the [changelog generator](https://github.com/github-changelog-generator/github-changelog-generator) to generate the changelog. _If you run into any issues with the generator, notify someone on UX Engineering group right away._
+1. Merge all approved PRs assigned to this week's release milestone into the `master` branch.
+   - Double check the [master branch's commit history](https://github.com/powerhome/playbook/commits/master)
+   - Confirm that you see all the PRs you merged for this week's release
+2. Checkout the master branch locally and `git pull` those new changes.
+3. Spin up a local server and double check that newly merged code is present and behaving as expected.  
+   - Use the `/all_kit_examples` route to scroll through every kit example on one page.
+   - Check the dev tools console for Javascript errors related to newly merged code.
+4. Next, run the [changelog generator](https://github.com/github-changelog-generator/github-changelog-generator) to generate the changelog. _If you run into any issues with the generator, notify someone on UX Engineering group right away._
 ```rb
 bin/rails app:changelog
 ```
 You will likely need to manually edit the changelog as this process is being improved.
 Ex. You should change the "UNRELEASED" title that the changelog generator produced in your CHANGELOG.md to match your new release number.
 
-5. Once that is all set and done run these commands in your terminal (you're still in your release branch)
+5. Next you'll need to locally upversion Playbook before publishing new RubyGem and NPM packages.  Run the following command in your local master branch.
 ```rb
 bin/rails app:pb_release:version
 ```
@@ -53,21 +57,17 @@ bin/rails app:pb_release:version
 
 6. You will be prompted to update Playbook enter `y`  in your terminal
 7. You will then be prompted to enter the version number that you are updating too. Enter your version number `x.x.x` in the terminal.
-8. Your `package.json`, and `gemfile.lock` files should have updated.
+8. Your `package.json`, and `Gemfile.lock` files should have updated.
 9. In the Playbook directory also update the `version.rb` file to the latest release version.
     - _Release script currently broken, `version.rb` update not automated_.
-10. Test your release branch again locally.
+10. Test your release branch again locally. This is your last chance to make changes/fix problematic code without having to cut a patch release!
     - Verify that all rails and react pages of Playbook are both working as intended, error-free.
     - You can skip this if you’ve tested in Milano 
-
-11. Once tested push up your changes
-12. Create a new PR with the version number `x.x.x`  pointed at master
-13. Squash & merge the release into the `master` branch
-14. In your Terminal go to the `master` branch on Playbook and `git pull`  to get the latest
-15. Push the new release. (This publishes to NPM or Ruby Gems.)
+11. If everything looks good push the new release. (This publishes to NPM and Ruby Gems.)
 ```rb
 bin/rails app:pb_release:push
 ```
+12. **Don't forget this step!** Once tested commit your changes (updated `CHANGELOG` and upversioned `package.json`, `Gemfile.lock`, and `version.rb`) and push them up to remote `master`.
 
 Congrats! You just updated Playbook to the latest version! 🎉
 
@@ -88,15 +88,8 @@ Congrats! You just updated Playbook to the latest version! 🎉
 10. Announce in Playbook that the release is live and the PR is in Nitro testing.
 
 
-### Final clean up and set up for the next release
+### Housekeeping and milestone management
 
-1. Inside of Playbook, setup a new branch off of `master`.
-    - We assume it will be a minor version. `git checkout -b vX.X.X` 
-2. `git push` your branch.
-3. Go to [Github Playbook Branch Settings](https://github.com/powerhome/playbook/settings/branches) and change the default branch to be the new branch you just created.
-4. Manually review each existing PR to confirm they are not based off of the old version.
-    - Update any PRs to the new branch.
-    - Delete the old version branch.
-5. Remove the old release milestone
-6. Setup a new [release milestone](https://github.com/powerhome/playbook/milestones). We should have several created so we can plan out future PRs.
+1. Close the old release milestone and create a new one from [this page](https://github.com/powerhome/playbook/milestones). We should have several created so we can plan out future PRs.
+2. Update PRs that didn't make it into this week's release, but are still pointed to this week's milestone, to point to next week's milestone.  i.e. bump them along so they aren't still pointed to the milestone you just closed.
 

@@ -36,7 +36,7 @@ For CI related problems please make sure you update the spreadsheet so we can ke
 # Playbook Release Process Step by Step
 
 1. Merge all approved PRs assigned to this week's release milestone into the `master` branch.
-   - Double check the [master branch's commit history](https://github.com/powerhome/playbook/commits/master)
+   - Double check [master's commit history](https://github.com/powerhome/playbook/commits/master)
    - Confirm that you see all the PRs you merged for this week's release
 2. Checkout the master branch locally and `git pull` those new changes.
 3. Spin up a local server and double check that newly merged code is present and behaving as expected.  

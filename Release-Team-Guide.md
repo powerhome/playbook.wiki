@@ -61,8 +61,6 @@ bin/rails app:pb_release:version
 9. In the Playbook directory also update the `version.rb` file to the latest release version.
     - _Release script currently broken, `version.rb` update not automated_.
 10. Test your release branch again locally. This is your last chance to make changes/fix problematic code without having to cut a patch release!
-    - Verify that all rails and react pages of Playbook are both working as intended, error-free.
-    - You can skip this if you’ve tested in Milano 
 11. If everything looks good push the new release. (This publishes to NPM and Ruby Gems.)
 ```rb
 bin/rails app:pb_release:push

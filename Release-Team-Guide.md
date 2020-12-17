@@ -65,7 +65,7 @@ bin/rails app:pb_release:version
 ```rb
 bin/rails app:pb_release:push
 ```
-12. **Don't forget this step!** Once tested commit your changes (updated `CHANGELOG` and upversioned `package.json`, `Gemfile.lock`, and `version.rb`) and push them up to remote `master`.
+12. **Don't forget this step!** Once tested, commit your changes (updated `CHANGELOG` and upversioned `package.json`, `Gemfile.lock`, and `version.rb`) and push them up to remote `master`.
 
 Congrats! You just updated Playbook to the latest version! 🎉
 

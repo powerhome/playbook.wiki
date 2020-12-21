@@ -75,7 +75,7 @@ Congrats! You just updated Playbook to the latest version! 🎉
 1. Go to the `nitro-web` repo locally. Pull the latest from the master branch.
 2. Create a new branch with the release as your branch name. ie `playbook-7.3.0`
 3. Within Nitro components > nitro_theme change `package.json` and `nitro_theme.gemspec` to use the release version of Playbook.
-4. Now run these commands in the root directory `./install.sh && ./bin/cobra exec --ruby 'bundle'`
+4. Now run these commands in the root directory `yarn && bundle && ./bin/cobra exec --ruby 'bundle'`
 5. Run `git diff` to verify the version changes. You should expect to see between 88-92 changed files.
 6. Now you can `add`, `commit`, and push up these changes to a remote branch.
 7. Open a PR, [reference an older PR for formatting](https://github.com/powerhome/nitro-web/pull/16997), and add the `Milano` tag to create a test deployment.

@@ -2,7 +2,7 @@
 
 ## Nitro & Releases
 * [Integrating Playbook Kits into Nitro Components](https://github.com/powerhome/playbook/wiki/Integrating-Playbook-Kits-into-Nitro-Components)
-* [Playbook Releases](https://github.com/powerhome/playbook/wiki/Releasing-a-New-Version)
+* [Playbook Releases](https://github.com/powerhome/playbook/wiki/Playbook-Releases)
 * [Changelog & Labels](https://github.com/powerhome/playbook/wiki/Changelog-&-Labels)
 
 ## Development Environment

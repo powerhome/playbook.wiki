@@ -167,3 +167,19 @@ lsof -wni tcp:3035
 kill -9 [PID Number without brackets]
 ```
 
+
+## Webpacker cannot create container
+```bash
+Creating playbook_webpacker_1 ... error
+
+Recreating playbook_web_1     ... done
+available
+
+ERROR: for webpacker  Cannot create container for service webpacker: Range of CPUs is from 0.01 to 3.00, as there are only 3 CPUs available
+ERROR: Encountered errors while bringing up the project.
+make[1]: *** [start] Error 1
+make: *** [it] Error 2
+```
+
+#### Solution
+Run `make stop`, `docker system prune`, then `make it`

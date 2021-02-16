@@ -9,13 +9,13 @@ Releasing an alpha version of Playbook is just like a normal release, we're just
 # **Steps**
 These steps are in [pb_release.rake](https://github.com/powerhome/playbook/blob/v7.2.0/lib/tasks/pb_release.rake). There they are for product release. The steps below modify those steps slightly so you can cut an alpha release.
 
-### Rails Changes
-If you made changes to Ruby/Rails - - - - -
-
 * Go to the root directory of Playbook
 * Change `package.json` & `version.rb` version of playbook to an unused version #
   * package.json - `"version": "6.8.2-alpha1"`
   * version.rb - `VERSION = "6.8.2.pre.alpha1"`
+
+### Rails Changes
+If you made changes to Ruby/Rails - - - - -
 
 * Then go to `pb_release.rake`, here we'll copy some commands and run them in the terminal.
   * Run `gem build playbook_ui.gemspec` in your terminal. This will create a gem file in your root.

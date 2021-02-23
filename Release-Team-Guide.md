@@ -80,11 +80,12 @@ Congrats! You just updated Playbook to the latest version! 🎉
 5. Run `git diff` to verify the version changes. You should expect to see between 88-92 changed files.
 6. Now you can `add`, `commit`, and push up these changes to a remote branch.
 7. Open a PR, [reference an older PR for formatting](https://github.com/powerhome/nitro-web/pull/16997), and add the `Milano` tag to create a test deployment.
-8. Wait for the PR to clear CI.
+8. Name the PR starting with the [NUXE-1223] the number of your testing story so your PR shows up in flight control.
+9. Wait for the PR to clear CI.
     - If there is an issue, try merging master.
-9. Pass off the PR to Ninjas for testing
+10. Pass off the PR to Ninjas for testing
     - Link the PR, Milano Deploy, and Runway ticket in the `Nitro UX Testing` channel in Connect.
-10. Announce in Playbook that the release is live and the PR is in Nitro testing.
+11. Announce in Playbook that the release is live and the PR is in Nitro testing.
 
 
 ### Housekeeping and milestone management

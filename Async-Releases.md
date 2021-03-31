@@ -1,7 +1,7 @@
 # Use this guide to create, test and release asynchronously.
 
 #### When ready to test in Nitro
-1. (Create an alpha release)[https://github.com/powerhome/playbook/wiki/Cutting-an-Alpha]
+1. [Create an alpha release](https://github.com/powerhome/playbook/wiki/Cutting-an-Alpha)
 2. Update Nitro to point to the alpha or if [rails only](https://gist.github.com/jasoncypret/ae382dd2ec99560d3ff255bd9dc369ce)
 3. Run cobra scripts
 4. Push updates & make a Nitro PR

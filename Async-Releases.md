@@ -10,12 +10,15 @@
 > Here You will detail the Where What & How you can copy and paste this template below.
 
 **Where to Test**
+
 _List the areas, nitro pages, URLs to test_
 
 **What to Test**
+
 _Specify the Kits updated in your release & what was changed_
 
 **How to Test**
+
 _Detail how to effectively test the updates made in your release_
 
 

@@ -5,7 +5,7 @@ We use Github issues as the primary way of requesting new features, and for iden
 3. If we are fixing or adding the feature, you should respond to the issue creator saying "This will be added to an upcoming sprint".
 4. Open a runway story
 5. Add the [issue number in brackets at the end title](https://nitro.powerhrg.com/runway/backlog_items/NUXE-455).
-6. Add an issue tag to the story.
+6. Add an "issue", & "playbook" tags to the story.
 7. Add the issue link in the description, and any additional details not covered in the issue.
 8. Save and grab the ID of the story
 9. Edit the issue title and add the Runway id in brackets [at the end title](https://github.com/powerhome/playbook/issues/1288)

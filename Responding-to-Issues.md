@@ -1,4 +1,4 @@
-We use Github issues as the primary way of requesting new features, and for identifying bugs in Playbook. We also use assignments to help sort out who is handling issues and releasing alphas. We created this guide to help standardize what is expected when responding to issues.
+We (UX Engineering) use Github issues as the primary way of requesting new features, and for identifying bugs in Playbook. We also use assignments to help sort out who is handling issues and releasing alphas. We created this guide to help standardize what is expected when responding to issues.
 
 1. Test out the issue. _Confirm it is not working as the issue creator intended. If the request will change Playbook in a fundamental way it is best to show at dailies before progressing._
 2. If we are not fixing or adding, please respond back to the issue creator with a detailed reason.

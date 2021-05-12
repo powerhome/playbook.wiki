@@ -40,7 +40,7 @@ For CI-related problems please make sure you update the spreadsheet so we can ke
    - Confirm that you see all the PRs you merged for this week's release
 2. Checkout the master branch locally and `git pull` those new changes.
 3. Spin up a local server and double-check that the newly merged code is present and behaving as expected.  
-   - Use the `/all_kit_examples` route to scroll through every kit
+   - Use the `/kits` route to scroll through every kit
    - Check your browser's dev tools console for Javascript errors related to newly merged code
    - Switch to dark mode and confirm everything looks as expected.
 4. Next, run the [changelog generator](https://github.com/github-changelog-generator/github-changelog-generator) to generate the changelog. _If you run into any issues with the generator, notify someone on the UX Engineering group right away._

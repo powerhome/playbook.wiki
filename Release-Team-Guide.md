@@ -35,32 +35,29 @@ For CI-related problems please make sure you update the spreadsheet so we can ke
 
 # Playbook Release Process Step by Step
 
-1. Merge all approved PRs assigned to this week's release milestone into the `master` branch.
+1. Read all the steps below at least once before doing anything!
+2. Merge all approved PRs assigned to the release milestone into the `master` branch.
    - Double check [master's commit history](https://github.com/powerhome/playbook/commits/master)
    - Confirm that you see all the PRs you merged for this week's release
-2. Checkout the master branch locally and `git pull` those new changes.
+3. Checkout the master branch locally and `git pull` those new changes.
 3. Spin up a local server and double-check that the newly merged code is present and behaving as expected.  
    - Use the `/kits` route to scroll through every kit
    - Check your browser's dev tools console for Javascript errors related to newly merged code
    - Switch to dark mode and confirm everything looks as expected.
-4. Next, run the [changelog generator](https://github.com/github-changelog-generator/github-changelog-generator) to generate the changelog. _If you run into any issues with the generator, notify someone on the UX Engineering group right away._
-```rb
-bin/rails changelog
-```
-You will likely need to manually edit the changelog as this process is being improved.
-Ex. You should change the "UNRELEASED" title that the changelog generator produced in your CHANGELOG.md to match your new release number.
-
-5. Next you'll need to locally up-version Playbook before publishing new RubyGem and NPM packages.  Run the following command in your local master branch.
+4. You'll need to locally up-version Playbook before publishing new RubyGem and NPM packages.  Run the following command in your local master branch.
 ```rb
 bin/rails pb_release:version
 ```
 ![](https://d2y84jyh761mlc.cloudfront.net/items/233u2D23220W2W0W0k2s/Screen%20Shot%202019-12-11%20at%202.28.13%20PM.png)
 
-6. You will be prompted to update Playbook enter `y`  in your terminal
-7. You will then be prompted to enter the version number that you are updating to. Enter your version number `x.x.x` in the terminal.
-8. Your `package.json`, and `Gemfile.lock` files should have updated.
-9. In the Playbook directory also update the `version.rb` file to the latest release version.
-    - _Release script currently broken, `version.rb` update, not automated_.
+5. You will be prompted to update Playbook enter `y`  in your terminal
+6. You will then be prompted to enter the version number that you are updating to. Enter your version number `x.x.x` in the terminal.
+7. Your `package.json`, `version.rb`, and `Gemfile.lock` files should have updated.
+8. Next, run the [changelog generator](https://github.com/github-changelog-generator/github-changelog-generator) to generate the changelog. _If you run into any issues with the generator, notify someone on the UX Engineering group right away._
+```rb
+bin/rails changelog
+```
+9. You should now see all of the categorized changes from the PRs you just merged into `master` and pulled down locally.
 10. Test your release branch again locally. This is your last chance to make changes/fix problematic code without having to cut a patch release!
 11. If everything looks good push the new release. (This publishes to NPM and Ruby Gems.)
 ```rb
@@ -77,6 +74,7 @@ Congrats! You just updated Playbook to the latest version! 🎉
 2. Create a new branch with the release as your branch name. ie `playbook-7.3.0`
 3. Within Nitro components > nitro_theme change `package.json` and `nitro_theme.gemspec` to use the release version of Playbook.
 4. Now run these commands in the root directory `yarn && bundle && ./bin/cobra exec --ruby 'bundle'`
+  a. If the `cobra` command is behaving wacky, you can run the same command synchronously like so: `for c in `./bin/cobra ls --ruby`; do (cd "components/$c"; bundle); done`
 5. Run `git diff` to verify the version changes. You should expect to see between 88-92 changed files.
 6. Now you can `add`, `commit`, and push up these changes to a remote branch.
 7. Open a PR, [reference an older PR for formatting](https://github.com/powerhome/nitro-web/pull/16997), and add the `Milano` tag to create a test deployment.

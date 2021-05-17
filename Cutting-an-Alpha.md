@@ -27,7 +27,7 @@ If you made changes to Ruby/Rails - - - - -
 If you made changes to Javascript - - - - -
 
 * Go to the root directory of Playbook
-* Run `docker-compose run web yarn release` in the terminal. (Generates distribution files)
+* Run `yarn release` in the terminal. (Generates distribution files)
 * Then run `rm dist/playbook-rails.css && rm dist/playbook-doc.css && mv dist/playbook-react.css dist/playbook.css` (remove rails CSS and move the react CSS)
 * `npm pack` (Pack up everything for the package.)
 * And run `npm publish playbook-ui-#{version}.tgz --tag alpha` but change version. (ie `playbook-ui-7.1.0-alpha1` - which publishes to NPM)

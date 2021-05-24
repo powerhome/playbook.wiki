@@ -1,5 +1,7 @@
 # Playbook Integration Guide
 
+If you are looking to create a Runway Ticket to cover Ninja testing in Nitro, [look here](https://github.com/powerhome/playbook/wiki/How-to-Create-a-Nitro-Runway-Ticket-for-Playbook-Testing)!
+
 ## Update Playbook Version
 > Note: Playbook should only be added to Nitro through NitroTheme. This way we will only have to update the version in one place.
 

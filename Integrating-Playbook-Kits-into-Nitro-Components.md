@@ -27,6 +27,12 @@ Bundle all nitro components so the change in Nitro Theme is recognized
 bundle && ./bin/cobra exec --ruby 'bundle'
 ```
 
+_In case the above command does not work, you can alternatively run this command to synchronously update all of the Nitro components:
+
+```bash
+for c in `./bin/cobra ls --ruby`; do (cd "components/$c"; bundle); done
+```_
+
 ## Add Playbook Helpers to Nitro Component
 Within your Nitro Component, add the following lines to the `application_controller.rb`
 

@@ -2,7 +2,7 @@
 Playbook releases operate on a weekly release schedule. We will cut a new release every Thursday. If we do not have enough to make an impactful release, we may defer until we have a more substantial version. We may also skip a release during a holiday week. We will cut any critical patches as needed.
 
 ### Release Team
-The releases are handled by these people: @jasoncypret @thestephenmarshall @jasperfurniss @kre8sions @bh247484 & @coleerikson. The responsibility will rotate each week.
+The releases are handled by these people: @jasoncypret @thestephenmarshall @jasperfurniss @kre8sions . The responsibility will rotate each week.
 
 ### Release Size Cap
 We have a general release cap at 15 PR’s so the release team can more easily publish a good, well-tested release for everyone. If the release already at capacity someone from the release team may contact you about tagging for a future release. If your PR spans many kits and files the release team may decide to release your PR stand alone. Again this is to keep the quality of the release at a high standard.

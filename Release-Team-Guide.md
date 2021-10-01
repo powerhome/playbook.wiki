@@ -53,11 +53,12 @@ bin/rails pb_release:version
 6. You will be prompted to update Playbook enter `y`  in your terminal
 7. You will then be prompted to enter the version number that you are updating to. Enter your version number `x.x.x` in the terminal.
 8. Your `package.json`, `version.rb`, and `Gemfile.lock` files should have updated.
-9. Next, run the [changelog generator](https://github.com/github-changelog-generator/github-changelog-generator) to generate the changelog. _If you run into any issues with the generator, notify someone on the UX Engineering group right away._
+9. Go ahead and and run `bundle && yarn` from each of the folders listed in the readme.
+10. Next, run the [changelog generator](https://github.com/github-changelog-generator/github-changelog-generator) to generate the changelog. _If you run into any issues with the generator, notify someone on the UX Engineering group right away._
 ```rb
 bin/rails changelog
 ```
-10. You should now see all of the categorized changes from the PRs you just merged into `master` and pulled down locally.
+10. You should now see all of the categorized changes from the PRs you just merged into `master` and pulled down locally. Remove Runway ID’s and 
 11. Test your release branch again locally. This is your last chance to make changes/fix problematic code without having to cut a patch release!
 12. If everything looks good push the new release. (This publishes to NPM and Ruby Gems.)
 ```rb
@@ -70,24 +71,18 @@ Congrats! You just updated Playbook to the latest version! 🎉
 
 ### Update Nitro to the latest version of Playbook
 
-1. Go to the `nitro-web` repo locally. Pull the latest from the master branch.
-2. Create a new branch with the release as your branch name. ie `playbook-7.3.0`
-3. Within Nitro components > nitro_theme change `package.json` and `nitro_theme.gemspec` to use the release version of Playbook.
-4. Now run these commands in the root directory `yarn && bundle && ./bin/cobra exec --ruby 'bundle'`
-  a. If the `cobra` command is behaving wacky, you can run the same command synchronously like so: `for c in `./bin/cobra ls --ruby`; do (cd "components/$c"; bundle); done`
-5. Run `git diff` to verify the version changes. You should expect to see between 88-92 changed files.
-6. Now you can `add`, `commit`, and push up these changes to a remote branch.
-7. Open a PR, [reference an older PR for formatting](https://github.com/powerhome/nitro-web/pull/16997), and add the `Milano` tag to create a test deployment.
-8. Name the PR starting with the [NUXE-1223] the number of your testing story so your PR shows up in flight control.
-9. Wait for the PR to clear CI.
+1. **Note: Anything that requires Nitro testing should be done before merging to playbook master.** 
+2. Go to the `nitro-web` repo locally. Pull the latest from the master branch.
+3. Create a new branch with the release as your branch name. ie `playbook/10.11.0`
+4. Within Nitro components > nitro_theme change `package.json` and `nitro_theme.gemspec` to use the release version of Playbook.
+5. Now run these commands in the root directory `.upgrade_playbook_ui`
+6. Run `git diff` to verify the version changes. You should expect to see between around 90+ changed files.
+7. Now you can `add`, `commit`, and push up these changes to a remote branch.
+8. Open a PR, [reference an older PR for formatting](https://github.com/powerhome/nitro-web/pull/16997), and add the `Milano` tag to create a test deployment.
+9. Name the PR starting with the [NUXE-1223] the number of your testing story so your PR shows up in flight control.
+10. Wait for the PR to clear CI.
     - If there is an issue, try merging master.
-10. Pass off the PR to Ninjas for testing
-    - Link the PR, Milano Deploy, and Runway ticket in the `Nitro UX Testing` channel in Connect.
-11. Announce in Playbook that the release is live and the PR is in Nitro testing.
+10. Announce in Playbook that the release is live and the PR is in Nitro testing.
 
 
-### Housekeeping and milestone management
-
-1. Close the old release milestone and create a new one from [this page](https://github.com/powerhome/playbook/milestones). We should have several created so we can plan out future PRs.
-2. Update PRs that didn't make it into this week's release, but are still pointed to this week's milestone, to point to next week's milestone.  i.e. bump them along so they aren't still pointed to the milestone you just closed.
-
+#power/ux-team/docs/tutorials

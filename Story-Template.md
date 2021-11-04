@@ -1,4 +1,5 @@
 **User Story**
+
 As a ___, I want ___ so that I ___
 
 **How does it work now?**
@@ -30,7 +31,8 @@ As a ___, I want ___ so that I ___
 **Any other technical details?**
 * Should any more details we have discussed be included?
 
-## Additional Details
+
 
 **Breaking Changes**
+
 Breaking changes are the things that cause the most problems & errors with the release. First, if you are unsure about whether a PR is breaking reach out to the Playbook team. Any deletion or rename of a prop is a breaking change unless it’s made backward compatible. Changes to prop types are also breaking. Changes to enum values can also be breaking depending on the use cases. Another clue for breaking changes is changes made to tests. If a PR includes a breaking change we need to treat it will considerable scrutiny. If possible help makes the PR backward compatible and adds comments about depreciation. The most ideal path is to first make changes backward compatible and flag for depreciation. We can then plan a future sprint to deprecate as well as handle any updates that need to be made in our sister apps.

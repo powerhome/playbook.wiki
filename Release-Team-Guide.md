@@ -56,6 +56,7 @@ bin/rails pb_release:version
 9. Go ahead and and run `bundle && yarn` from each of the folders listed in the readme.
 10. Next, run the [changelog generator](https://github.com/github-changelog-generator/github-changelog-generator) to generate the changelog. _If you run into any issues with the generator, notify someone on the UX Engineering group right away._
 ```rb
+cd playbook
 bin/rails changelog
 ```
 10. You should now see all of the categorized changes from the PRs you just merged into `master` and pulled down locally. Remove Runway ID’s and 

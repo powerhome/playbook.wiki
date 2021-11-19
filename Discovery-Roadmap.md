@@ -3,7 +3,7 @@
 
 # Scrum Team Discovery Roadmap
 
-## Step 1. Getting to know the Team
+## Getting to know the Team
 - Attend all scrum ceremonies
 	* Stand ups
 	* Planning
@@ -17,7 +17,7 @@
 		* The Scrum Master is in charge of organizing the backlog and ceremonies. Meeting with them and the Producteer can give you a sense of what is going to come up in the near term for future sprints.
 ---
 
-## Step 2. Knowing the Business behind the team
+## Knowing the Business behind the team
 - [ ] Figure out what business area the Scrum Team operates in 
 	- Operations (Project Services or Installation Services)
 	- Revenue (Anything regarding sales HomeTour, Pulse, etc)
@@ -37,7 +37,7 @@
 
 ---
 
-## Step 3. Getting to the Designs
+## Getting to the Designs
 Once you know the business area that your team is in you should exactly know where the Design files live.
 Design files will follow a structure like so in Figma
 Business Area Name -> Project Name -> Project File 
@@ -50,7 +50,7 @@ Get Familiar with Playbook and study our existing kits and patterns this will he
  
 ---
 
-## Step 4. Identifying Scrum Team Roadmap & Work 
+## Identifying Scrum Team Roadmap & Work 
 Now that you are on a Scrum Team one of the main things to do is figure out what the team will be working on in the next weeks, months days, and quarter. Typically you and your producteer should meet at least once a week to establish a Roadmap of High-level areas that the team will be working on in the near future. This will help you prioritize your design work throughout the week and enable you to design ahead of the dev team's needs. It is on UX team members to always be designing ahead of development work so that we are always a few steps ahead of any project. If we ever get to a point where we are way ahead of our Teams Roadmap this then frees up our time to do more discovery and exploratory design concepts for projects way into the future.
 
 - [ ] Schedule a Weekly Meeting with your Producteer to go over the main areas that the scrum team will be working on in the near future (the next 3 months). Also, get a sense of what the team is planning to work on within the year if possible. Once you have this information create a running list and save it to always refer back to.

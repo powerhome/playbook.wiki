@@ -1,6 +1,6 @@
 **User Story**
 
-As a ___, I want ___ so that I ___
+As a Playbook user, I want ___ so that I ___
 
 **How does it work now?**
 * It works only on rails pages

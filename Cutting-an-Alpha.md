@@ -17,8 +17,9 @@ These steps are in [pb_release.rake](https://github.com/powerhome/playbook/blob/
 ### Rails Changes
 If you made changes to Ruby/Rails - - - - -
 
+* Go to the Playbook directory (From `/playbook`)
 * Then go to `pb_release.rake`, here we'll copy some commands and run them in the terminal.
-  * (From `/playbook`) Run `gem build playbook_ui.gemspec` in your terminal. This will create a gem file in your root.
+  * Run `gem build playbook_ui.gemspec` in your terminal. This will create a gem file in your root.
     * Copy that filename, it should look something like this `playbook_ui-6.8.2.pre.alpha1.gem`
   * Run `gem push playbook_ui-6.8.2.pre.alpha1.gem`, it will prompt you to login.
     * This will push that version to https://rubygems.org/ so you can access it from another project.
@@ -26,7 +27,7 @@ If you made changes to Ruby/Rails - - - - -
 ### Javascript Changes
 If you made changes to Javascript - - - - -
 
-* Go to the root directory of Playbook
+* Go to the Playbook directory (From `/playbook`)
 * Run `yarn release` in the terminal. (Generates distribution files)
 * Then run `rm dist/playbook-rails.css && rm dist/playbook-doc.css && mv dist/playbook-react.css dist/playbook.css` (remove rails CSS and move the react CSS)
 * `npm pack` (Pack up everything for the package.)

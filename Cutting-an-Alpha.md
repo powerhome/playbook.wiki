@@ -18,7 +18,7 @@ These steps are in [pb_release.rake](https://github.com/powerhome/playbook/blob/
 If you made changes to Ruby/Rails - - - - -
 
 * Then go to `pb_release.rake`, here we'll copy some commands and run them in the terminal.
-  * Run `gem build playbook_ui.gemspec` in your terminal. This will create a gem file in your root.
+  * (From `/playbook`) Run `gem build playbook_ui.gemspec` in your terminal. This will create a gem file in your root.
     * Copy that filename, it should look something like this `playbook_ui-6.8.2.pre.alpha1.gem`
   * Run `gem push playbook_ui-6.8.2.pre.alpha1.gem`, it will prompt you to login.
     * This will push that version to https://rubygems.org/ so you can access it from another project.

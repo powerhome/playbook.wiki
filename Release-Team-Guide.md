@@ -66,6 +66,7 @@ bin/rails changelog
 bin/rails pb_release:push
 ```
 13. **Don't forget this step!** Once tested, commit your changes (updated `CHANGELOG` and up-versioned `package.json`, `Gemfile.lock`, and `version.rb`) and push them up to remote `master`.
+14. You MUST run the setup install from the main README after releasing. The release script removes files that are needed for the production website to run.
 
 Congrats! You just updated Playbook to the latest version! 🎉
 

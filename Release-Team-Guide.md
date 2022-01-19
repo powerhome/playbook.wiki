@@ -53,7 +53,7 @@ bin/rails pb_release:version
 6. You will be prompted to update Playbook enter `y`  in your terminal
 7. You will then be prompted to enter the version number that you are updating to. Enter your version number `x.x.x` in the terminal.
 8. Your `package.json`, `version.rb`, and `Gemfile.lock` files should have updated.
-9. Go ahead and and run `bundle && yarn` from each of the folders listed in the readme.
+9. Go ahead and and run `./setup.sh` from the umbrella directory.
 10. Next, run the [changelog generator](https://github.com/github-changelog-generator/github-changelog-generator) to generate the changelog. _If you run into any issues with the generator, notify someone on the UX Engineering group right away._
 ```rb
 cd playbook

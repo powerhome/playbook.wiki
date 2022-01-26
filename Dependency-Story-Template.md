@@ -1,26 +1,24 @@
 **User Story**
 
-As a Playbook user, I want ___ so that I ___
+As a Playbook engineer, I want to keep my dependencies up to date so that I feel confident Playbook is secure and upgrade ready for clients.
 
-**How does it work now?**
-* It works only on rails pages
+**Upgrade Best Practices for Risk Management**
 
+* LOW: For upgrades that are only in the `playbook-website` folder are generally considered low risk as they should only affect the website. Simple testing locally and Milano should suffice before merging.
+* MED: Upgrades are small version bumps and a supporting library is considered a medium risk. Simple testing locally and Milano should suffice in most cases.
+* MED/HIGH: Upgrades that directly support kits should be considered as a medium to high risk depending on what was updated. These usually require some digging into what was changed. These MAY require alpha testing with Ninjas depending on what you discover.
+* HIGH: First class dependencies (rails, or node updates) should be treated with care and are considered high risk. These WILL require an alpha test with Ninjas before merging.
 
-**How should it work?**
-* It should work everywhere
+Note this is just a guide but does not replace discussing with the team. When in doubt ask others what classification to give and what level of testing should be required.
 
 
 **Acceptance Criteria**
-* It should do this…it should do that
-* It should use these props names
-* It should be styled this way
-* It displays a doc examples for each prop setting
-* It has descriptions needed to explain how to use this kit. This might include importing libraries, for example.
-* It includes all spec tests (for rails kits)
-* It includes all spec tests (for react kits)
+* It has been tested thoroughly based on the risk factor listed above.
+* If needed an alpha has been tested by the team and the ninjas.
+* It was tested locally in all the major pages and kits.
+* It was tested in Milano in all the major pages and kits.
+* Confirmed nothing is broken
 * It contains [a label that targets the correct update](https://github.com/powerhome/playbook/wiki/Changelog-&-Labels)
-* It contains a screenshot of each doc example on the PR
-
 
 **Testing & Release**
 * Add a Milano label

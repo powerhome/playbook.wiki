@@ -1,4 +1,4 @@
-# Getting Started
+# Getting Started 
 
 1. You must be an NPM contributor for [playbook-ui](https://rubygems.org/gems/playbook_ui)
 ```sh
@@ -35,7 +35,7 @@ For CI-related problems please make sure you update the spreadsheet so we can ke
 
 # Playbook Release Process Step by Step
 
-1. Read all the steps below at least once before doing anything!
+1. Read all the steps below at least once before doing anything and DO NOT USE THIS AN ALPHA RELEASE GUIDE! 
 2. Merge all approved PRs assigned to the release milestone into the `master` branch.
    - Double check [master's commit history](https://github.com/powerhome/playbook/commits/master)
    - Confirm that you see all the PRs you merged for this week's release
@@ -59,7 +59,7 @@ bin/rails pb_release:version
 cd playbook
 bin/rails changelog
 ```
-10. You should now see all of the categorized changes from the PRs you just merged into `master` and pulled down locally. Remove Runway ID’s and 
+10. You should now see all of the categorized changes from the PRs you just merged into `master` and pulled down locally. Remove Runway ID’s and post an image of the readme preview inside of connect to get some 👀 on it as an engineering team.
 11. Test your release branch again locally. This is your last chance to make changes/fix problematic code without having to cut a patch release!
 12. If everything looks good push the new release. (This publishes to NPM and Ruby Gems.)
 ```rb

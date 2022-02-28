@@ -9,17 +9,12 @@ As a CEO, I want power story data to in a table to it can be refreshed as I need
 **How should it work?**
 * It needs new columns named ___
 
-
-Name of the table, list of columns in the table, any potential restraints on the column data (precision and scale for decimals, etc)
-Sample CSV from Yash to upload locally
-Example of expected data structure needed for the charts
-
 **Acceptance Criteria**
 * Sample CSV Is Located Here
 * Add a new table named
 * Add a new column named (Where spend's data type is decimal (12,2))
-* It should look good on 1920x1080 (Try to limit the need to scroll)
-* Assets should be stored in their own section now a general folder
+* Hook it up to the [react/rails component](https://github.com/powerhome/nitro-web/blob/master/components/power_story/app/views/power_story/client_applications/index.html.erb)
+* Replace the dummy data with your real data
 * It contains a label called "power story"
 * It contains a screenshot of each doc example on the PR
 

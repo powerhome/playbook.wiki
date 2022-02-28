@@ -1,4 +1,5 @@
 **User Story**
+
 As a CEO, I want ___ so that I ___
 
 **How does it work now?**

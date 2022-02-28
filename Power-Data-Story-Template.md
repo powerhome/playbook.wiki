@@ -3,7 +3,7 @@
 As a CEO, I want power story data to in a table to it can be refreshed as I need it
 
 **How does it work now?**
-* It has a table named ___
+* It has a table named: `power_story_`
 
 
 **How should it work?**
@@ -11,7 +11,7 @@ As a CEO, I want power story data to in a table to it can be refreshed as I need
 
 **Acceptance Criteria**
 * Sample CSV Is Located Here
-* Add a new table named
+* Add a new table named `power_story_`
 * Add a new column named (Where spend's data type is decimal (12,2))
 * Hook it up to the [react/rails component](https://github.com/powerhome/nitro-web/blob/master/components/power_story/app/views/power_story/client_applications/index.html.erb)
 * Replace the dummy data with your real data

@@ -15,7 +15,7 @@ As a CEO, I want ___ so that I ___
 * It should be styled this way
 * Avoid using custom CSS and use [Playbook global props](https://playbook.powerapp.cloud/visual_guidelines) first.
 * It should look good on 1920x1080 (Try to limit the need to scroll)
-* Assets should be stored in their own section now a general folder
+* Assets should be stored in their own section NOT a general folder
 * It contains a label called "power story"
 * It contains a screenshot of each doc example on the PR
 

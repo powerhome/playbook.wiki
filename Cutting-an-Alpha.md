@@ -13,7 +13,7 @@ These steps are in [pb_release.rake](https://github.com/powerhome/playbook/blob/
 * Change `package.json` & `version.rb` version of playbook to an unused version #
   * package.json - `"version": "6.8.2-pre-alpha1"`
   * version.rb - `VERSION = "6.8.2.pre.alpha1"`
-* Run `./setup.sh` from the root directory
+* Run `./setup.sh` from the root directory - this updates the lock files
 
 ### Rails Changes
 If you made changes to Ruby/Rails - - - - -

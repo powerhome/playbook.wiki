@@ -37,9 +37,10 @@ If you made changes to Javascript - - - - -
 
 ### Using the Alpha in Nitro
 * Within Nitro `components > nitro_theme` change `package.json` and `nitro_theme.gemspec` to use your versions you just created.
-* Then run the `./install.sh` in your terminal from the root directory of Nitro
+* Then run the `bundle update --conservative playbook_ui` in your terminal from the current directory and the umbrella directory of Nitro
   * This installs dependencies.
-* Then run `./bin/cobra exec --ruby 'bundle'`
+* Run `yarn` in the umbrella directory
+* Then, from the same directory, run `./bin/cobra exec --no-interactive --ruby --dependents nitro_theme "bundle update --conservative playbook_ui"`
   * Installs dependencies in sub-components.
 
 ### Congrats! 🎉

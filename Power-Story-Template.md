@@ -1,6 +1,8 @@
 **User Story**
 
 As a CEO, I want ___ so that I ___
+As a CEO, I want updates to growth so I can relay my message
+
 
 **How does it work now?**
 * It works only on rails pages

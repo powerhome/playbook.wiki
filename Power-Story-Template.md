@@ -1,6 +1,7 @@
 **User Story**
 
 As a CEO, I want ___ so that I ___
+
 As a CEO, I want updates to growth so I can relay my message
 
 
@@ -13,6 +14,9 @@ As a CEO, I want updates to growth so I can relay my message
 
 
 **Acceptance Criteria**
+
+All changes have been addressed
+
 * It should do this…it should do that
 * It should be styled this way
 * Avoid using custom CSS and use [Playbook global props](https://playbook.powerapp.cloud/visual_guidelines) first.
@@ -21,6 +25,16 @@ As a CEO, I want updates to growth so I can relay my message
 * It contains a label called "power story"
 * It contains a screenshot of each doc example on the PR
 
+
+
+**Changes**
+
+1. Change 2021-2024 to Year 1, 2, 3, ect
+1. Combine the card around both the graph and the table
+1. Add a separator between the graph and table
+1. Fix the table size to a max width to not let it become unreadable
+1. Apply tabular nums to the text
+1. Align text center for years and value
 
 **Testing**
 * Send Jason a screenshot as it's been developed

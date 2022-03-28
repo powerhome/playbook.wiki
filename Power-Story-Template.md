@@ -23,6 +23,8 @@ As a CEO, I want updates to growth so I can relay my message
 
 
 **Testing**
+* Send Jason a screenshot as it's been developed
+* Jason's approval is required for product signoff
 * Add a Milano label
 * Merge to master after feedback has been addressed and approved code review.
 * The release team will make a release and update Nitro accordingly (no action from you is required)

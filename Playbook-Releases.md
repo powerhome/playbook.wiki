@@ -2,7 +2,7 @@
 Playbook releases can occur anytime a PR merge to master. If these updates are needed in our sister applications a release is made. The only caveats are general updates or upgrades to the website or documentation-only improvements. The release team will use their best judgment as to whether the release is very small or larger and includes several PR's. The team may also skip a release during a holiday week, however, they will cut any critical patches as needed.
 
 ### Release Team
-The releases are handled by these people: @jasoncypret @thestephenmarshall @jasperfurniss @kre8sions.
+The releases are handled by these people: @jasoncypret @thestephenmarshall @jasperfurniss
 
 ### Subscribe for updates
 If you want to get notified about releases you can subscribe to this project to get notified when a new release Tag is created. You can also subscribe on [RubyGems.org](https://rubygems.org/gems/playbook_ui) or [npm](https://www.npmjs.com/package/playbook-ui).

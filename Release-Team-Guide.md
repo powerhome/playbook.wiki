@@ -78,7 +78,7 @@ Congrats! You just updated Playbook to the latest version! 🎉
 3. Create a new branch with the release as your branch name. ie `playbook/10.11.0`
 4. Within Nitro components > nitro_theme change `package.json` and `nitro_theme.gemspec` to use the release version of Playbook.
 5. Now run these commands in the root directory `./upgrade_playbook_ui -v 10.11.0`
-6. Run `git diff` to verify the version changes. You should expect to see between around 90+ changed files.
+6. Run `git diff` to verify the version changes. You should expect to see between around 100 changed files (90+ gemfile.lock's and 1 yarn.lock).
 7. Now you can `add`, `commit`, and push up these changes to a remote branch.
 8. Open a PR, [reference an older PR for formatting](https://github.com/powerhome/nitro-web/pull/16997), and add the `Milano` tag to create a test deployment.
 9. Name the PR starting with the [NUXE-1223] the number of your testing story so your PR shows up in flight control.

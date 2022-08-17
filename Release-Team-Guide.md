@@ -44,8 +44,9 @@ For CI-related problems please make sure you update the spreadsheet so we can ke
    - Use the `/kits` route to scroll through every kit
    - Check your browser's dev tools console for Javascript errors related to newly merged code
    - Switch to dark mode and confirm everything looks as expected.
-5. You'll need to locally up-version Playbook before publishing new RubyGem and NPM packages.  Run the following command in your local master branch from the `playbook/playbook` directory:
+5. You'll need to locally up-version Playbook before publishing new RubyGem and NPM packages.  Run the following command in your local master branch from the `playbook` directory:
 ```rb
+cd playbook
 bin/rails pb_release:version
 ```
 ![](https://d2y84jyh761mlc.cloudfront.net/items/233u2D23220W2W0W0k2s/Screen%20Shot%202019-12-11%20at%202.28.13%20PM.png)

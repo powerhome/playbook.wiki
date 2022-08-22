@@ -2,7 +2,7 @@
 Playbook releases happen on an as-needed basis but typically we are aiming for once a week around **Thursdays**. No deploys on Fridays!
 
 ## Rotation: **Haulted**
-Stephen Marshall (The Gatekeeper "GK") is the only one performing releases at the moment. The release team (Jason, Jon Jasper, and Stephen) would rotate on who would release every week before the rotation haulted.
+~Stephen Marshall~ Jasper Furniss (The Gatekeeper "GK") is the only one performing releases at the moment. The release team (Jason, Jon Jasper, and Stephen) would rotate on who would release every week before the rotation haulted.
 
 ## PR Limit for Releases: **~ 7 Approved PRs**
 We aim to trigger a release when we have approximately 7 approved PRs. We chose this because after releasing Playbook with a large PR count a few times we have seen issues arise in Nitro when the PR count is much higher. This number is partially arbitrary and may be adjusted over time. 

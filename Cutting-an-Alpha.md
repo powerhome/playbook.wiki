@@ -1,6 +1,12 @@
 "Cutting an Alpha" is the process of creating an alpha release of Playbook so you can test changes in another project. Most likely, you would test an alpha in Nitro.
 
-Releasing an alpha version of Playbook is just like a normal release, we're just manually changing some values with specific naming conventions.
+Releasing an alpha version of Playbook is just like a normal release, but with some minor differences described below:
+
+- No tag is created in Github.
+- Version numbers include the word "pre" and "alpha" to indicate their intent.
+- Testing is typically hyper-focused on a single problem or kit
+
+
 
 ## **You will need**
 * An account on https://rubygems.org/ with access to our gems repo. Jason Cypret can give you access.

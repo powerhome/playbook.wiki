@@ -11,7 +11,7 @@ If you want to get notified about new releases, you can subscribe to this projec
 You have a couple of options available to you if you want to test a kit. You can use `yarn link` or change your `package.json` & `Gemfile` paths to point to a path on your local machine. Depending on your environment, the aforementioned methods may not work. The best way to test is to request an "alpha" version to be created for you based on your working branch in Github. Reach out to the release team from within your PR to set this up. For more information [see this page](https://github.com/powerhome/playbook/wiki/Testing-Playbook-Locally).
 
 ### Release Versioning 
-Playbook will adhere as closely as possible to the [Semantic Versioning Guidlines](https://semver.org/#semantic-versioning-specification-semver) when creating new release versions. 
+Playbook will adhere as closely as possible to the [Semantic Versioning Guidelines](https://semver.org/#semantic-versioning-specification-semver) when creating new release versions. 
 
 It is important that the contributor is aware of versioning patterns. Details should be added in the working PR for the release team to determine the type of release to be made: `minor`, `major`, `patch`, `pre (alpha)` 
 

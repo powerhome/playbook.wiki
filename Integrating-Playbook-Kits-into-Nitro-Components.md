@@ -23,17 +23,10 @@ Check to be sure the styles for Playbook kits are imported into NitroTheme [appl
 ```
 
 ## Bundle All Nitro Components
-Bundle all nitro components so the change in Nitro Theme is recognized
 
-```bash
-bundle && ./bin/cobra exec --ruby 'bundle'
-```
+**Note:** This script supports alpha Playbook versions as well by auto-detection!
 
-_In case the above command does not work, you can alternatively run this command to synchronously update all of the Nitro components:_
-
-```bash
-for c in `./bin/cobra ls --ruby`; do (cd "components/$c"; bundle); done
-```
+`./upgrade_playbook_ui -v [VERSION_NUMBER_HERE]`
 
 ## Add Playbook Helpers to Nitro Component
 Within your Nitro Component, add the following lines to the `application_controller.rb`

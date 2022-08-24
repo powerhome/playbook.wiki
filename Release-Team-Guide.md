@@ -35,7 +35,7 @@ For CI-related problems please make sure you update the spreadsheet so we can ke
 
 # Playbook Release Process Step by Step
 
-1. Read all the steps below at least once before doing anything and DO NOT USE THIS AN ALPHA RELEASE GUIDE! 
+1. Read all the steps below at least once before doing anything and **DO NOT USE THIS AN ALPHA RELEASE GUIDE**! 
 2. Merge all approved PRs assigned to the release milestone into the `master` branch.
    - Double check [master's commit history](https://github.com/powerhome/playbook/commits/master)
    - Confirm that you see all the PRs you merged for this week's release
@@ -51,11 +51,11 @@ bin/rails pb_release:version
 ```
 ![](https://d2y84jyh761mlc.cloudfront.net/items/233u2D23220W2W0W0k2s/Screen%20Shot%202019-12-11%20at%202.28.13%20PM.png)
 
-6. You will be prompted to update Playbook enter `y`  in your terminal
-7. You will then be prompted to enter the version number that you are updating to. Enter your version number `x.x.x` in the terminal.
+6. Follow the command prompts in the terminal
+7. Be sure and enter your version number format like this `x.x.x` in the terminal.
 8. Your `package.json`, `version.rb`, and `Gemfile.lock` files should have updated.
-9. Next, cd back into the root directory (`cd ../`) and run `./setup.sh`.
-10. Next, run the [changelog generator](https://github.com/github-changelog-generator/github-changelog-generator) to generate the changelog. _If you run into any issues with the generator, notify someone on the UX Engineering group right away._
+9. Change back into the root directory (`cd ../`) and run `./setup.sh`.
+10. Run the [changelog generator](https://github.com/github-changelog-generator/github-changelog-generator) to generate the changelog. _If you run into any issues with the generator, notify someone on the UX Engineering group right away._
 ```rb
 cd playbook
 bin/rails changelog
@@ -71,6 +71,23 @@ bin/rails pb_release:push
 
 Congrats! You just updated Playbook to the latest version! 🎉
 
+### Using the Dry Run Feature
+
+The release script supports "dry run" mode by simply adding `-- -d` to the end of the command listed above:
+```
+bin/rails pb_release:push -- -d
+```
+
+This feature also works for `pb_release:version` and is provided so that you may test the release script output before committing or publishing anything to the internet.
+
+#### What Does it Do Differently?
+
+- It does not create a release tag in Github
+- It does not push gems to rubygems.org
+- It does not publish NPM packages to npmjs.com
+- It does not cleanup any resulting `.tar.gz` or `.gem` files
+
+You can inspect and unpack the output and do whatever you need to with these when you use the `-- -d` "dry run" mode flag.
 
 ### Update Nitro to the latest version of Playbook
 

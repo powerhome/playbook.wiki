@@ -32,7 +32,7 @@ Releasing an alpha version of Playbook is just like a normal release, but with s
 
 ### Using the Alpha in Nitro
 
-See [this page for information on updating Nitro](https://github.com/powerhome/playbook/wiki/Integrating-Playbook-Kits-into-Nitro-Components)
+See [this page for information on updating Nitro](https://github.com/powerhome/playbook/wiki/Integrating-Playbook-Kits-into-Nitro-Components#bundle-all-nitro-components)
 
 ### Congrats! 🎉
 Your local Nitro repo should be running the alpha version of your Playbook changes.

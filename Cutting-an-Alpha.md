@@ -24,6 +24,10 @@ bin/rails pb_release:version
 <br/>
 As you can see above, the release script will auto-detect the alpha version if it contains `pre.alpha`. It also correctly version the `package.json` version for NPM, so you do not need to do anything manual!
 
+2. When you run `bin/rails pb_release:push`, the script will again auto-detect the alpha version and apply the `--tag alpha` for npmjs.com. No manual edits needed!
+
+
+
 ### Using the Alpha in Nitro
 * Within Nitro `components > nitro_theme` change `package.json` and `nitro_theme.gemspec` to use your versions you just created.
 * Then run the `bundle update --conservative playbook_ui` in your terminal from the current directory and the umbrella directory of Nitro

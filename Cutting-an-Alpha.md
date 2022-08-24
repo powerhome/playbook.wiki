@@ -21,7 +21,7 @@ bin/rails pb_release:version
 ```
 
 <img width="1051" alt="184703335-8763dce8-d968-4534-8563-dbe3fdcc6d36" src="https://user-images.githubusercontent.com/2293844/186515113-ec957934-226c-493f-9945-e05092af4c90.png">
-
+<br/>
 As you can see above, the release script will auto-detect the alpha version if it contains `pre.alpha`. It also correctly version the `package.json` version for NPM, so you do not need to do anything manual!
 
 ### Using the Alpha in Nitro

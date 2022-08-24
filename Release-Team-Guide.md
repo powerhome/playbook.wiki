@@ -71,7 +71,7 @@ bin/rails pb_release:push
 
 Congrats! You just updated Playbook to the latest version! 🎉
 
-### Using the Dry Run Feature
+### Using the Dry Run Feature (optional)
 
 The release script supports "dry run" mode by simply adding `-- -d` to the end of the command listed above:
 ```

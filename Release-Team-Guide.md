@@ -35,7 +35,8 @@ For CI-related problems please make sure you update the spreadsheet so we can ke
 
 # Playbook Release Process Step by Step
 
-1. Read all the steps below at least once before doing anything and **DO NOT USE THIS AN ALPHA RELEASE GUIDE**! [Visit this page for information on cutting an alpha release.](https://github.com/powerhome/playbook/wiki/Cutting-an-Alpha). 
+1. Read all the steps below at least once before doing anything and **DO NOT USE THIS AN ALPHA RELEASE GUIDE**! 
+[Visit this page for information on cutting an alpha release.](https://github.com/powerhome/playbook/wiki/Cutting-an-Alpha). 
 2. Merge all approved PRs assigned to the release milestone into the `master` branch.
    - Double check [master's commit history](https://github.com/powerhome/playbook/commits/master)
    - Confirm that you see all the PRs you merged for this week's release

@@ -33,6 +33,10 @@ For CI-related problems please make sure you update the spreadsheet so we can ke
 
 ---
 
+# Avoid Mistakes: Try The Dry Run Feature First
+
+https://github.com/powerhome/playbook/wiki/Playbook-Releases:-Dry-Run-Feature
+
 # Playbook Release Process Step by Step
 
 1. Read all the steps below at least once before doing anything and **DO NOT USE THIS AS AN ALPHA RELEASE GUIDE**! 

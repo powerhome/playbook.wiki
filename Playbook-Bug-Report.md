@@ -2,24 +2,24 @@
 
 ## Description
 
-### Expected behavior
+#### Expected behavior
 A clear and concise description of what you expected to happen.
 
-### Describe the bug
+#### Describe the bug
 A clear and concise description of what the bug is.
 
 ## Details
 
-### Milano Link to an Open Pull Request with the Bug
+#### Milano Link to an Open Pull Request with the Bug
 Include a milano link with the full url path to where the bug can be seen.
 
-### Relative Path & Branch Name
+#### Relative Path & Branch Name
 If no milano build exists, please include your full localhost url with the relative path included, as well as a branch in nitro that we can checkout locally and spin up. 
 
-### Video or Gif
+#### Video or Gif
 Please include a short video or gif demonstrating your bug. 
 
-### Screenshots
+#### Screenshots
 Please include at least one screenshot demonstrating your bug. 
 
 ## Urgency
@@ -44,7 +44,7 @@ Steps to reproduce the behavior:
 3. Scroll down to '....'
 4. See error
 
-### Device 
+#### Device 
 
 #### Desktop (please complete the following information):
  - OS: [e.g. iOS]

@@ -1,6 +1,3 @@
-# Playbook Bug Report
-
-
 ## ✍️ Description 
 
 #### Expected behavior

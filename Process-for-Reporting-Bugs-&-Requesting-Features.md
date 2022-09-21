@@ -1,4 +1,3 @@
-# Playbook Bug Reporting Process
 ## If your issue is a bug:
 
 1. Fill out the following for your bug:  [A Playbook Bug Report](https://github.com/powerhome/playbook/wiki/Playbook-Bug-Report)

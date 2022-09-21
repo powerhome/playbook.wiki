@@ -22,27 +22,25 @@ Please include at least one screenshot demonstrating your bug.
 
 ## ✋ Urgency
 
-##### High:
+#### High:
   The current sprint for scrum team is blocked.
   Bug is breaking things currently on production environments in multiple places or a single high-impact location.
 
-##### Medium
+#### Medium
   My current sprint is not blocked, but we need the bug fixed for upcoming work. 
   My bug includes stylistic changes but is not crucial to functionality. 
 
-##### Low
+#### Low
   Not needed for any upcoming work in the next month.
   Playbook docs updates.
 
 ## 🚶‍♀️ Steps to Reproduce
 
-Steps to reproduce the behavior:
+#### Steps to reproduce the behavior:
 1. Go to '...'
 2. Click on '....'
 3. Scroll down to '....'
 4. See error
-
-#### Device 
 
 #### Desktop (please complete the following information):
  - OS: [e.g. iOS]

@@ -1,6 +1,7 @@
 # Playbook Bug Report
 
-## Description
+
+## ✍️ Description 
 
 #### Expected behavior
 A clear and concise description of what you expected to happen.
@@ -8,7 +9,7 @@ A clear and concise description of what you expected to happen.
 #### Describe the bug
 A clear and concise description of what the bug is.
 
-## Details
+## 📄 Details
 
 #### Milano Link to an Open Pull Request with the Bug
 Include a milano link with the full url path to where the bug can be seen.
@@ -22,7 +23,7 @@ Please include a short video or gif demonstrating your bug.
 #### Screenshots
 Please include at least one screenshot demonstrating your bug. 
 
-## Urgency
+## ✋ Urgency
 
 ##### High:
   The current sprint for scrum team is blocked.
@@ -36,7 +37,7 @@ Please include at least one screenshot demonstrating your bug.
   Not needed for any upcoming work in the next month.
   Playbook docs updates.
 
-## Steps to Reproduce
+## 🚶‍♀️ Steps to Reproduce
 
 Steps to reproduce the behavior:
 1. Go to '...'
@@ -57,5 +58,5 @@ Steps to reproduce the behavior:
  - Browser [e.g. stock browser, safari]
  - Browser Version [e.g. 22]
 
-## Additional context
+## 📎 Additional context
 Add any other context about the problem here.

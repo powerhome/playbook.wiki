@@ -1,3 +1,7 @@
+**For All Non-Power Employees:** Please use report an issue through [our github issues](https://github.com/powerhome/playbook/issues/new/choose).
+
+***
+
 ## If your issue is a bug:
 
 1. Fill out the following for your bug:  [A Playbook Bug Report](https://github.com/powerhome/playbook/wiki/Playbook-Bug-Report)
@@ -34,8 +38,5 @@ The Playbook Team will determine if more action is needed and will follow-up wit
 
 
 
-***
 
-
-**For All Non-Power Employees:** Please use report an issue through [our github issues](https://github.com/powerhome/playbook/issues/new/choose).
 

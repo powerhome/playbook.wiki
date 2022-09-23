@@ -1,4 +1,4 @@
-**For All Non-Power Employees:** Please use report an issue through [our github issues](https://github.com/powerhome/playbook/issues/new/choose).
+**For All Non-Power Employees:** Please report an issue through [our github issues](https://github.com/powerhome/playbook/issues/new/choose).
 
 ***
 

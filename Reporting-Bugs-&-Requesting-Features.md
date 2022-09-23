@@ -2,19 +2,23 @@
 
 ***
 
+## Discuss your issue in the Playbook Channel in Connect. 
+
+Ask yourself these questions first: 
+
+
 ## If your issue is a bug:
 
-1. Fill out the following for your bug:  [A Playbook Bug Report](https://github.com/powerhome/playbook/wiki/Playbook-Bug-Report)
+1. Use the [Playbook Bug Report](https://github.com/powerhome/playbook/wiki/Playbook-Bug-Report) to gather the required information.
 
-2. Discuss in the Playbook Channel in Connect 
+2. Confirm your findings in the Playbook Channel in Connect.
 
 3. Work with UX Engineers as they troubleshoot.  This may include:
-- Mentioning urgency that you chose in your Playbook Bug Report.
 - Highlighting things you've already tried.
 - Pairing over a zoom call. 
 - Collaborating outside of the Playbook channel. 
 
-4. Adding to the Playbook Backlog in Runway
+4. Collaborating on a Runway Ticket 
 * A UXE will open a story on the backlog and add you, the nitro dev, as a reviewer. 
 * A UXE will also add the UX Designer on your scrum team as a reviewer. 
 * A UXE will copy your Playbook Bug Report and paste it directly into the Runway Story where it can be tracked by stakeholders.

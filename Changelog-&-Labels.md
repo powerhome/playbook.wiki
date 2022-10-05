@@ -14,7 +14,7 @@ This is used when your PR contains library upgrades or doc/site improvements.  G
 ### New Kit
 Use this when adding a new kit to Playbook
 
-### Deprecation
+### Deprecated
 Use this label when you have removed or plan to remove kits or props. These are usually NOT backward compatible.
 
 ### Breaking

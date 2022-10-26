@@ -1,4 +1,4 @@
-In playbook, there is a kit generator.
+In playbook, there is a kit generator. Servers do not need to be running to run the kit generator, but if they are, be sure to stop and restart the servers after running the generator to allow everything to update properly. 
 
 # Usage
 ```bash
@@ -68,7 +68,7 @@ The kit generator creates all the files and imports a base kit needs.
 * Kit Rails Example Usage at `app/pb_kits/playbook/pb_my_kit/docs/_my_kit_default.html.erb`
 
 #### React Kits
-* Kit React Component created at `app/pb_kits/playbook/pb_my_kit/_my_kit.jsx`
+* Kit React Component created at `app/pb_kits/playbook/pb_my_kit/_my_kit.tsx`
 * Kit React Example Usage at `app/pb_kits/playbook/pb_my_kit/docs/_my_kit_default.jsx`
 * Kit React Examples index at `app/pb_kits/playbook/pb_my_kit/docs/index.js`
 * Kit React Pack file at `app/pb_kits/playbook/packs/pb_my_kit.js`

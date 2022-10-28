@@ -26,7 +26,7 @@ Ask yourself these questions first:
 ## If your issue is a feature request:
 
 1. A UX Designer should be your first point of contact. 
-Reach out to the designer on your team. Your UX Designer will bring the request back to the Playbook Team for discussion.
+Reach out to the designer on your team. Your UX Designer will bring the request back to the Playbook Team in our Nitro UX channel for discussion.
 The whole UX team works extremely hard to make sure that what goes into Playbook, belongs in Playbook. 
 The Playbook Team will determine if more action is needed and will follow-up with your request. 
 

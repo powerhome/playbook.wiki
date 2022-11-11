@@ -3,7 +3,7 @@ This project uses the [github-changelog-generator](https://github.com/github-cha
 We use the following labels to generate the section headings within the changelog: `enhancement`, `bug`, `improvement`, `new kit`, `deprecated`, & `breaking`.
 
 ### Enhancement
-This is used when your PR contains new features, new props, or new design variants. These are backward compatible.
+This is used when your PR contains new features, new props, or new design variants. These are backward compatible. Typescript conversions also fall under this category.
 
 ### Bug
 Fixes to issues discovered in Playbook

@@ -23,3 +23,8 @@
 
 ## Playbook Form System
 * [Getting Started](https://github.com/powerhome/playbook/wiki/Playbook-Forms)
+
+## Process To Follow For UX Engineers
+* [Process From Review to Done](https://github.com/powerhome/playbook/wiki/Process-From-Review-to-Done)
+* [Changelog and Labels](https://github.com/powerhome/playbook/wiki/Changelog-&-Labels)
+* [Responding to Issues](https://github.com/powerhome/playbook/wiki/Responding-to-Issues)

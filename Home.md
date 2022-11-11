@@ -13,10 +13,6 @@
 ## Building Playbook Kits
 * [Generating a Kit](https://github.com/powerhome/playbook/wiki/Generating-a-Kit)
 * [Rails Kit](https://github.com/powerhome/playbook/wiki/Rails-Kit)
-* [Rails Kit Helpers](https://github.com/powerhome/playbook/wiki/Rails-Kit-Helpers)
-* [Using a Kit within a Kit](https://github.com/powerhome/playbook/wiki/Using-a-Kit-within-a-Kit)
-* [Understanding Rails Kit HTML Wrapper](https://github.com/powerhome/playbook/wiki/Understanding-Rails-Kit-HTML-Wrapper)
-* [Kit Stylesheet](https://github.com/powerhome/playbook/wiki/Kit-Stylesheet)
 
 ## Samples Pages
 * [Samples Pages & How to Create Them](https://github.com/powerhome/playbook/wiki/Sample-Pages-&-How-to-Create-Them)

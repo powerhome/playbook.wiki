@@ -21,8 +21,5 @@
 ## Samples Pages
 * [Samples Pages & How to Create Them](https://github.com/powerhome/playbook/wiki/Sample-Pages-&-How-to-Create-Them)
 
-## Sketch & Abstract
-* [Removing old libraries from abstract](https://github.com/powerhome/playbook/wiki/Removing-old-libraries-from-Abstract)
-
 ## Playbook Form System
 * [Getting Started](https://github.com/powerhome/playbook/wiki/Playbook-Forms)

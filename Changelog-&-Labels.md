@@ -1,6 +1,6 @@
 This project uses the [github-changelog-generator](https://github.com/github-changelog-generator/github-changelog-generator). We automatically generate our [changelog](https://github.com/powerhome/playbook/blob/master/CHANGELOG.md) each release based off the title of the PR + the labels used. 
 
-We use the following labels to generate the section headings within the changelog: `enhancement`, `bug`, `improvement`, `new kit`, `deprecated`, & `breaking`.
+We use the following labels to generate the section headings within the changelog: `enhancement`, `bug`, `improvement`, `new kit`, `deprecated`, & `breaking`. Do not use more than one of the following labels on a PR.
 
 ### Enhancement
 This is used when your PR contains new features, new props, or new design variants. These are backward compatible. Typescript conversions also fall under this category.

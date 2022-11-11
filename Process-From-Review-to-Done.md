@@ -9,10 +9,10 @@ _If you don't get a review and you are blocked you need to reach out to the revi
 
 
 ## Ready for release
-* Confirm a review has been done from a Playbook Admin
+* Confirm a review has been done from the Playbook Lead
 * Confirm both reviewers in runway have approved the story
 * The Playbook Lead to add the tag "Ready for Release" to the PR and move the story to the Ready for Release column
-* DO NOT merge your own PR even if it has been approved. The Playbook Admin member responsible for the next release will merge PRs as part of their release process.
+* DO NOT merge your own PR even if it has been approved. The Playbook Lead responsible for the next release will merge PRs as part of their release process.
 
 ## Definition of done
 * The PR has merged to master

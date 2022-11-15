@@ -1,4 +1,4 @@
-In playbook, there is a kit generator. Servers do not need to be running to run the kit generator, but if they are, be sure to stop and restart the servers after running the generator to allow everything to update properly. 
+Creating a new kit requires multiple files in multiple locations in the repo so to make the process easier, Playbook provides a Kit Generator that creates the base files that can be build upon. Servers do not need to be running to run the kit generator, but if they are, be sure to stop and restart the servers after running the generator to allow everything to update properly. 
 
 # Usage
 ```bash
@@ -12,7 +12,7 @@ bin/rails generate kit "Button" --props text variant disabled
 ```
 When passing the props option through the generator, the Kit Class is generated will all props ready to use in Rails HTML Partial. 
 
-*Note: This functionality does not yet exist for react. React props must be added manually within your JSX component for now.*
+*Note: This functionality does not yet exist for react. React props must be added manually within your TSX component for now.*
 
 #### Defining props with type
 ```bash
@@ -75,3 +75,6 @@ The kit generator creates all the files and imports a base kit needs.
 * Kit added to Index for React Files at `app/pb_kits/playbook/index.js`
 * Imported into main kit js at `app/pb_kits/playbook/packs/kits.js`
 * Imported examples into examples js at `app/pb_kits/playbook/packs/examples.js`
+
+#### Note:
+When adding to the menu.yml file, the generator does not reorder the list to place the new kit in alphabetical order but simply places it at the bottom of the list. Placing the new kit in the correct place alphabetically can be done manually.

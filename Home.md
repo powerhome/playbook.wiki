@@ -3,6 +3,7 @@
 ## Nitro & Releases
 * [Integrating Playbook Kits into Nitro Components](https://github.com/powerhome/playbook/wiki/Integrating-Playbook-Kits-into-Nitro-Components)
 * [Playbook Releases](https://github.com/powerhome/playbook/wiki/Playbook-Releases)
+* [Playbook Release Process Step by Step](https://github.com/powerhome/playbook/wiki/Release-Team-Guide#playbook-release-process-step-by-step)
 * [Changelog & Labels](https://github.com/powerhome/playbook/wiki/Changelog-&-Labels)
 * [Release Team Guide](https://github.com/powerhome/playbook/wiki/Release-Team-Guide)
 * [Dry Run Feature](https://github.com/powerhome/playbook/wiki/Playbook-Releases:-Dry-Run-Feature)

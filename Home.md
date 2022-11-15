@@ -29,3 +29,4 @@
 
 ## Templates
 * [Power Data Story Template](https://github.com/powerhome/playbook/wiki/Power-Data-Story-Template)
+* [Power Story Template](https://github.com/powerhome/playbook/wiki/Power-Story-Template)

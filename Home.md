@@ -28,3 +28,4 @@
 * [Responding to Issues](https://github.com/powerhome/playbook/wiki/Responding-to-Issues)
 
 ## Templates
+* [Power Data Story Template](https://github.com/powerhome/playbook/wiki/Power-Data-Story-Template)

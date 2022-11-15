@@ -26,3 +26,5 @@
 * [Process From Review to Done](https://github.com/powerhome/playbook/wiki/Process-From-Review-to-Done)
 * [Changelog and Labels](https://github.com/powerhome/playbook/wiki/Changelog-&-Labels)
 * [Responding to Issues](https://github.com/powerhome/playbook/wiki/Responding-to-Issues)
+
+## Templates

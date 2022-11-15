@@ -4,6 +4,7 @@
 * [Integrating Playbook Kits into Nitro Components](https://github.com/powerhome/playbook/wiki/Integrating-Playbook-Kits-into-Nitro-Components)
 * [Playbook Releases](https://github.com/powerhome/playbook/wiki/Playbook-Releases)
 * [Changelog & Labels](https://github.com/powerhome/playbook/wiki/Changelog-&-Labels)
+* [Release-Team-Guide](https://github.com/powerhome/playbook/wiki/Release-Team-Guide)
 
 ## Development Environment
 * [Common Errors & Solutions](https://github.com/powerhome/playbook/wiki/Common-Errors-&-Solutions)

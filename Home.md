@@ -25,6 +25,7 @@
 * [Process From Review to Done](https://github.com/powerhome/playbook/wiki/Process-From-Review-to-Done)
 * [Changelog and Labels](https://github.com/powerhome/playbook/wiki/Changelog-&-Labels)
 * [Responding to Issues](https://github.com/powerhome/playbook/wiki/Responding-to-Issues)
+* [Creating Runway Stories Dos and Don'ts](https://github.com/powerhome/playbook/wiki/Runway-Stories)
 
 ## Templates
 * [Power Data Story Template](https://github.com/powerhome/playbook/wiki/Power-Data-Story-Template)

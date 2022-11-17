@@ -1,9 +1,10 @@
 # Welcome to the Playbook Wiki
 
-## Nitro & Releases
+## Process Guidelines For Nitro Developers
 * [Integrating Playbook Kits into Nitro Components](https://github.com/powerhome/playbook/wiki/Integrating-Playbook-Kits-into-Nitro-Components)
 * [Playbook Releases](https://github.com/powerhome/playbook/wiki/Playbook-Releases)
 * [Changelog & Labels](https://github.com/powerhome/playbook/wiki/Changelog-&-Labels)
+* [Playbook Bug Report Template](https://github.com/powerhome/playbook/wiki/Playbook-Bug-Report-Template)
 
 ## Development Environment
 * [Common Errors & Solutions](https://github.com/powerhome/playbook/wiki/Common-Errors-&-Solutions)
@@ -19,7 +20,7 @@
 ## Playbook Form System
 * [Getting Started](https://github.com/powerhome/playbook/wiki/Playbook-Forms)
 
-## Process To Follow For UX Engineers
+## Process Guidelines For UX Engineers
 * [Process From Review to Done](https://github.com/powerhome/playbook/wiki/Process-From-Review-to-Done)
 * [Changelog and Labels](https://github.com/powerhome/playbook/wiki/Changelog-&-Labels)
 * [Responding to Issues](https://github.com/powerhome/playbook/wiki/Responding-to-Issues)

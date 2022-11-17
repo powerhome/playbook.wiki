@@ -5,6 +5,7 @@
 * [Playbook Releases](https://github.com/powerhome/playbook/wiki/Playbook-Releases)
 * [Changelog & Labels](https://github.com/powerhome/playbook/wiki/Changelog-&-Labels)
 * [Playbook Bug Report Template](https://github.com/powerhome/playbook/wiki/Playbook-Bug-Report-Template)
+* [Reporting Bugs and Requesting Features](https://github.com/powerhome/playbook/wiki/Reporting-Bugs-&-Requesting-Features)
 
 ## Development Environment
 * [Common Errors & Solutions](https://github.com/powerhome/playbook/wiki/Common-Errors-&-Solutions)

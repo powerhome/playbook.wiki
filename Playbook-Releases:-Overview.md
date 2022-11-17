@@ -23,4 +23,4 @@ It is important that the contributor is aware of versioning patterns. Details sh
 
 ***
 
-For more information about "how" to create a Playbook release, see the [Playbook Release Process Step by Step](https://github.com/powerhome/playbook/wiki/Release-Team-Guide#playbook-release-process-step-by-step) guide.
+For more information about "how" to create a Playbook release, see our [Huddle docs](https://huddle.powerapp.cloud/projects/404/artifacts).

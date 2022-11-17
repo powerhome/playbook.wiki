@@ -21,11 +21,6 @@
 ## Playbook Form System
 * [Getting Started](https://github.com/powerhome/playbook/wiki/Playbook-Forms)
 
-## Process Guidelines For UX Engineers
-* [Process From Review to Done](https://github.com/powerhome/playbook/wiki/Process-From-Review-to-Done)
-* [Responding to Issues](https://github.com/powerhome/playbook/wiki/Responding-to-Issues)
-* [Creating Runway Stories Dos and Don'ts](https://github.com/powerhome/playbook/wiki/Runway-Stories)
-
 ## Templates
 * [Power Data Story Template](https://github.com/powerhome/playbook/wiki/Power-Data-Story-Template)
 * [Power Story Template](https://github.com/powerhome/playbook/wiki/Power-Story-Template)

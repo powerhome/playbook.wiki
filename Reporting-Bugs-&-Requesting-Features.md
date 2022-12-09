@@ -19,9 +19,11 @@ Ask yourself these questions first:
 - Collaborating outside of the Playbook channel. 
 
 4. Collaborating on a Runway Ticket 
-* A UXE will open a story on the backlog and add you, the nitro dev, as a reviewer. 
-* A UXE will also add the UX Designer on your scrum team as a reviewer. 
-* A UXE will copy your Playbook Bug Report and paste it directly into the Runway Story where it can be tracked by stakeholders.
+* The Playbook Producteer will open a story on the backlog
+* The Playbook Producteer will add the Nitro dev as a reviewer.
+* The Playbook Producteer will add the UX Designer as a reviewer.
+* The Playbook Producteer or UX Engineer will copy your Playbook Bug Report and paste it directly into the Runway Story where it can be tracked by stakeholders.
+* If you are a UX Designer [review the steps for making a handoff](https://huddle.powerapp.cloud/projects/125/artifacts/3508).
 
 ## If your issue is a feature request:
 
@@ -30,17 +32,11 @@ Reach out to the designer on your team. Your UX Designer will bring the request 
 The whole UX team works extremely hard to make sure that what goes into Playbook, belongs in Playbook. 
 The Playbook Team will determine if more action is needed and will follow-up with your request. 
 
-2. If the teams confirms that their intended UX design warrants a new feature inside of Playbook's system, we will make a feature story.
+2. After the feature request has been vetted by design team, we will make a feature story.
 
 3. Adding to the Playbook Backlog in Runway
-* A UX Designer & UX Engineer will open a story on the backlog and add you, the nitro dev, as a reviewer. 
-* A UX Designer will assign a UX Engineer the work and add themselves as a reviewer
-* If needed, an investigative story for a UX Engineer will be made first!
-
-
-
-
-
-
-
-
+* The Playbook Producteer will open a story on the backlog.
+* If you are a UX Designer [review the steps for making a handoff](https://huddle.powerapp.cloud/projects/125/artifacts/3508).
+* The Playbook Producteer will add the Nitro dev as a reviewer.
+* The Playbook Producteer will add the UX Designer as a reviewer.
+* If needed, an investigative story for a UX Engineer will be made first

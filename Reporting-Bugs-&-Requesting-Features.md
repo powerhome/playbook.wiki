@@ -9,7 +9,7 @@ Ask yourself these questions first:
 
 ## If your issue is a bug:
 
-1. Use the [Playbook Bug Report](https://github.com/powerhome/playbook/wiki/Playbook-Bug-Report) to gather the required information.
+1. Use the [Playbook Bug Report](https://github.com/powerhome/playbook/wiki/Playbook-Bug-Report-Template) to gather the required information.
 
 2. Confirm your findings in the Playbook Channel in Connect.
 

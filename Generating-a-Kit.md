@@ -1,6 +1,8 @@
 Creating a new kit requires multiple files in multiple locations in the repo so to make the process easier, Playbook provides a Kit Generator that creates the base files that can be build upon. Servers do not need to be running to run the kit generator, but if they are, be sure to stop and restart the servers after running the generator to allow everything to update properly. 
 
 # Usage
+You must be inside playbook/playbook to run this command:
+
 ```bash
 bin/rails generate kit "Button"
 ```

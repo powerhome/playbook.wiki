@@ -1,12 +1,12 @@
 This project uses the [github-changelog-generator](https://github.com/github-changelog-generator/github-changelog-generator). We automatically generate our [changelog](https://github.com/powerhome/playbook/blob/master/CHANGELOG.md) each release based off the title of the PR + the labels used. 
 
-We use the following labels to generate the section headings within the changelog: `enhancement`, `bug`, `improvement`, `new kit`, `deprecated`, & `breaking`. Do not use more than one of the following labels on a PR.
+We use the following labels to generate the section headings within the changelog: `enhancement`, `bug`, `improvement`, `new kit`, `deprecated`, & `breaking`. __Do not use more than one of the following labels on a PR.__
 
 ### Enhancement
 This is used when your PR contains new features, new props, or new design variants. These are backward compatible. Typescript conversions also fall under this category.
 
 ### Bug
-Fixes to issues discovered in Playbook
+Fixes to issues and bugs discovered in Playbook.
 
 ### Improvements
 This is used when your PR contains library upgrades or doc/site improvements.  Generally will not affect the kit in any way. These are backward compatible.
@@ -18,4 +18,4 @@ Use this when adding a new kit to Playbook
 Use this label when you have removed or plan to remove kits or props. These are usually NOT backward compatible.
 
 ### Breaking
-This label indicates that a breaking change was introduced. Use this when your update is NOT backward compatible.
+This label indicates that a breaking change was introduced. Use this when your update is NOT backward compatible. It should be noted that PRs with a breaking change are usually a major release. If your PR is introducing a breaking change, please reach out to the Playbook team for feedback.

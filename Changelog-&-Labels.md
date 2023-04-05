@@ -18,4 +18,4 @@ Use this when adding a new kit to Playbook
 Use this label when you have removed or plan to remove kits or props. These are usually NOT backward compatible.
 
 ### Breaking
-This label indicates that a breaking change was introduced. Use this when your update is NOT backward compatible. It should be noted that PRs with a breaking change are usually a major release. If your PR is introducing a breaking change, please reach out to the Playbook team for feedback.
+This label indicates that a breaking change was introduced. Use this when your update is NOT backward compatible. Any deletion or rename of a prop is a breaking change unless it’s made backward compatible. Changes to prop types are also breaking. Changes to enum values can also be breaking depending on the use cases. Another clue for breaking changes are updates to tests. If a PR includes a breaking change we need to treat it with considerable scrutiny. If you are unsure if your PR is a breaking change or not, please reach out to the Playbook team for feedback.

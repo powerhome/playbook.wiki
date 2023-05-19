@@ -28,9 +28,6 @@ As a Playbook engineer, I want to keep my dependencies up to date so that I feel
 Note this is just a guide but does not replace discussing with the team. When in doubt ask others what classification to give and what level of testing should be required.
 
 
-GitHub Existing PR Number
-#1740
-
 **Acceptance Criteria**
 * It has been tested thoroughly based on the risk factor listed above.
 * If needed an alpha has been tested by the team and the ninjas.

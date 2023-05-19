@@ -24,6 +24,6 @@
 ## Runway Story Templates
 * [Power Data Story Template](https://github.com/powerhome/playbook/wiki/Power-Data-Story-Template)
 * [Power Story Template](https://github.com/powerhome/playbook/wiki/Power-Story-Template)
-* [Dependency Story Template](https://github.com/powerhome/playbook/wiki/Dependency-Story-Template)
+* [Dependency Story Template](https://github.com/powerhome/playbook/wiki/Dependency-Story-Process-&-Template)
 * [New Kit Template](https://github.com/powerhome/playbook/wiki/New-Kit-Template)
 * [General Playbook Story Template](https://github.com/powerhome/playbook/wiki/Story-Template)

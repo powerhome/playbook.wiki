@@ -1,3 +1,19 @@
+Our Tools & Cadence for Managing Dependencies
+
+# Tools
+
+In Playbook, we use Renovate to help us manage our updates. 
+Renovate maintains two open PRs for updating. 
+https://github.com/powerhome/playbook/pulls/app%2Frenovate
+
+# Cadence
+A story (once-a-week) should be made for investigating the two open renovate PRs. 
+It should be assigned to a playbook engineer. As an engineer, you are responsible for following the story assigned to you. 
+
+Here's the story template for Playbook's Dependency's that a producteer can use to make a story for the runway board.
+
+
+# Story Template
 **User Story**
 
 As a Playbook engineer, I want to keep my dependencies up to date so that I feel confident Playbook is secure and upgrade ready for clients.

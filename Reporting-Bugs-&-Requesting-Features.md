@@ -23,6 +23,8 @@
 * The Playbook Producteer or UX Engineer will copy your Playbook Bug Report and paste it directly into the Runway Story where it can be tracked by stakeholders.
 * If you are a UX Designer [review the steps for making a handoff](https://huddle.powerapp.cloud/projects/125/artifacts/3508).
 
+***
+
 ### Process for Requesting a New Feature:
 
 * Contact the UX Designer on your team who will complete the following:

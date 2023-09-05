@@ -5,7 +5,7 @@
 ## Discuss your issue in the Playbook Channel in Connect. 
 
 
-Process for Reporting a Bug:
+### Process for Reporting a Bug:
 
 1. Use the [Playbook Bug Report](https://github.com/powerhome/playbook/wiki/Playbook-Bug-Report-Template) to gather the required information.
 
@@ -23,7 +23,7 @@ Process for Reporting a Bug:
 * The Playbook Producteer or UX Engineer will copy your Playbook Bug Report and paste it directly into the Runway Story where it can be tracked by stakeholders.
 * If you are a UX Designer [review the steps for making a handoff](https://huddle.powerapp.cloud/projects/125/artifacts/3508).
 
-Process for Requesting a New Feature:
+### Process for Requesting a New Feature:
 
 * Contact the UX Designer on your team who will complete the following:
 1. Submit a feature request via the Nitro UX Connect channel that includes 

@@ -2,7 +2,6 @@
 
 ## Process Guidelines For Nitro Developers
 * [Integrating Playbook Kits into Nitro Components](https://github.com/powerhome/playbook/wiki/Integrating-Playbook-Kits-into-Nitro-Components)
-* [Changelog & Labels](https://github.com/powerhome/playbook/wiki/Changelog-&-Labels)
 * [Playbook Bug Report Template](https://github.com/powerhome/playbook/wiki/Playbook-Bug-Report-Template)
 * [Reporting Bugs and Requesting Features](https://github.com/powerhome/playbook/wiki/Reporting-Bugs-&-Requesting-Features)
 * [Playbook Release Overview](https://github.com/powerhome/playbook/wiki/Playbook-Releases:-Overview)
